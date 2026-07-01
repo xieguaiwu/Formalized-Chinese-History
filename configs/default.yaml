@@ -1,0 +1,124 @@
+# FCH Default Configuration
+# Environment-specific overrides: configs/local.yaml (gitignored)
+
+project:
+  name: fch
+  version: "0.1.0"
+  data_dir: data/
+
+ctext:
+  base_url: "https://api.ctext.org"
+  rate_limit_delay: 0.5
+  timeout: 30.0
+  cache_dir: data/raw/ctext_cache/
+
+corpus:
+  # MVP dynasties
+  mvp_dynasties:
+    - urn: "ctp:han-shu"
+      name: "漢書"
+      dynasty_name: "西漢"
+      year_start: -206
+      year_end: 220
+    - urn: "ctp:xin-tang-shu"
+      name: "新唐書"
+      dynasty_name: "唐"
+      year_start: 618
+      year_end: 907
+
+  # Full dynasties for production
+  all_dynasties:
+    - urn: "ctp:shi-ji"           # 史記
+    - urn: "ctp:han-shu"          # 漢書
+    - urn: "ctp:hou-han-shu"      # 後漢書
+    - urn: "ctp:san-guo-zhi"      # 三國志
+    - urn: "ctp:jin-shu"          # 晉書
+    - urn: "ctp:song-shu"         # 宋書
+    - urn: "ctp:nan-qi-shu"       # 南齊書
+    - urn: "ctp:liang-shu"        # 梁書
+    - urn: "ctp:chen-shu"         # 陳書
+    - urn: "ctp:wei-shu"          # 魏書
+    - urn: "ctp:bei-qi-shu"       # 北齊書
+    - urn: "ctp:zhou-shu"         # 周書
+    - urn: "ctp:sui-shu"          # 隋書
+    - urn: "ctp:nan-shi"          # 南史
+    - urn: "ctp:bei-shi"          # 北史
+    - urn: "ctp:jiu-tang-shu"     # 舊唐書
+    - urn: "ctp:xin-tang-shu"     # 新唐書
+    - urn: "ctp:jiu-wu-dai-shi"   # 舊五代史
+    - urn: "ctp:xin-wu-dai-shi"   # 新五代史
+    - urn: "ctp:song-shi"         # 宋史
+    - urn: "ctp:liao-shi"         # 遼史
+    - urn: "ctp:jin-shi"          # 金史
+    - urn: "ctp:yuan-shi"         # 元史
+    - urn: "ctp:ming-shi"         # 明史
+
+nlp:
+  model_name: "SIKU-Bert/sikuroberta"
+  max_seq_length: 510
+  window_stride: 256
+  confidence_threshold: 0.7
+  
+  training:
+    ner:
+      epochs: 5
+      batch_size: 16
+      learning_rate: 2.0e-5
+      warmup_ratio: 0.1
+      weight_decay: 0.01
+      fp16: true
+    event:
+      epochs: 8
+      batch_size: 32
+      learning_rate: 3.0e-5
+      warmup_ratio: 0.1
+      weight_decay: 0.01
+      fp16: true
+      threshold: 0.5
+    relation:
+      epochs: 5
+      batch_size: 16
+      learning_rate: 2.0e-5
+      warmup_ratio: 0.1
+      weight_decay: 0.01
+      fp16: true
+
+model:
+  seed: 42
+  num_warmup: 2000
+  num_samples: 2000
+  num_chains: 4
+  target_accept_prob: 0.80
+  max_tree_depth: 10
+  
+  sbc:
+    n_simulations: 100
+    n_dynasties: 3
+    T: 300
+    nlp_noise_f1: 0.70
+
+timeseries:
+  window_sizes:
+    integration_proxy: 30
+    disorg_force_political: 30
+    disorg_force_economic: 30
+    ideological_deviation: 30
+    reform_rate: 20
+    external_pressure: 20
+    elite_stability: 50
+    social_unrest: 30
+    succession_crisis: 30
+  smoothing: true
+  smoothing_sigma_ratio: 0.1667  # window / 6
+
+logging:
+  level: INFO
+  format: json
+  file: logs/fch.log
+
+compute:
+  # Set to "cpu" for local, "gpu" for cloud
+  device: "cpu"
+  # Cloud server when available
+  remote_host: "<SERVER_IP_REDACTED>"
+  remote_port: 14912

@@ -1,0 +1,86 @@
+[project]
+name = "fch"
+version = "0.1.0"
+description = "Formalized Chinese History — Corpus-Driven Detection of Ultrastable Structural Cycles"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "CC BY 4.0" }
+authors = [{ name = "FCH Team" }]
+
+dependencies = [
+    "httpx>=0.27",
+    "lxml>=5.3",
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "networkx>=3.3",
+    "pyyaml>=6.0",
+    "python-json-logger>=2.0",
+    "tqdm>=4.66",
+    "pydantic>=2.8",
+    "click>=8.1",
+    "rich>=13.7",
+]
+
+[project.optional-dependencies]
+nlp = [
+    "torch>=2.3",
+    "transformers>=4.43",
+    "datasets>=2.20",
+    "seqeval>=1.2",
+    "accelerate>=0.33",
+]
+model = [
+    "jax[cpu]>=0.4.30",
+    "numpyro>=0.15",
+    "arviz>=0.18",
+]
+kg = [
+    "neo4j>=5.23",
+    "rdflib>=7.0",
+    "sparqlwrapper>=2.0",
+]
+sem = [
+    "semopy>=2.3",
+    "statsmodels>=0.14",
+]
+notebook = [
+    "jupyter>=1.0",
+    "matplotlib>=3.9",
+    "plotly>=5.23",
+    "seaborn>=0.13",
+]
+dev = [
+    "pytest>=8.3",
+    "pytest-cov>=5.0",
+    "mypy>=1.11",
+    "ruff>=0.5",
+    "pre-commit>=3.8",
+]
+cloud = [
+    "jax[cuda12]>=0.4.30",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.3",
+    "pytest-cov>=5.0",
+    "mypy>=1.11",
+    "ruff>=0.5",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
