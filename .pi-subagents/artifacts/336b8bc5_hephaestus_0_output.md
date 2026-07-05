@@ -1,0 +1,1 @@
+Script runs correctly from any directory. Let me provide the acceptance report.

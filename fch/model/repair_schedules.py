@@ -33,6 +33,20 @@ _REPAIR_EVENTS = {
     "Mesopotamia":       [-2334, -2112, -1792, -1365, -626, 750],
     "Japan":             [250, 858, 1185, 1333, 1603, 1868],
     "Mesoamerica":       [100, 800, 1325, 1428, 1521],
+    # ── NEW: India_Deccan (Maurya→Gupta→Delhi Sultanate→Mughal→Maratha) ──
+    "India_Deccan":      [-322, -185, -100, 320, 606, 1206, 1526, 1674],
+    # ── NEW: CentralAsia (Xiongnu→Göktürk→Mongol→Timurid) ──
+    "CentralAsia":       [-209, 552, 744, 1206, 1370],
+    # ── NEW: Egypt (Old→Middle→New Kingdom→Ptolemaic→Roman conquest) ──
+    "Egypt":             [-2686, -2055, -1550, -1070, -525, -332, 642],
+    # ── NEW: Andean (Chavín→Moche→Wari→Tiwanaku→Inca) ──
+    "Andean":            [-900, 100, 600, 1000, 1438, 1533],
+    # ── NEW: Persia (Achaemenid→Parthian→Sassanid→Safavid) ──
+    "Persia":            [-559, -330, -247, 224, 651, 1501],
+    # ── NEW: Southeast Asia (Funan→Khmer→Ayutthaya) ──
+    "SoutheastAsia":     [100, 802, 1351, 1431],
+    # ── NEW: Europe/Frankish (Merovingian→Carolingian→Capetian→Revolution) ──
+    "Europe":            [-481, -752, 800, 987, 1789],
 }
 
 

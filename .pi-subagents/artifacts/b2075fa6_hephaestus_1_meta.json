@@ -1,0 +1,57 @@
+{
+  "runId": "b2075fa6",
+  "agent": "hephaestus",
+  "task": "Create `/home/xieguiawu/Desktop/ML/Formalized-Chinese-History/scripts/expanded_nga_prediction.py` — expand from 12 civilizations to ALL 35 Seshat NGAs as individual data points, dramatically increasing sample size.\n\n## CRITICAL CONTEXT\nThe current model has only 12 civilizations × ~100 timepoints = ~1200 samples. Tree models overfit. By using all 35 Seshat NGAs as individual time series, we get ~3500+ samples. This should help nonlinear models and improve generalization.\n\n## What to Build\n\nRead these files first:\n- `scripts/seshat_real_prediction.py` — existing Seshat loading code\n- `scripts/collapse_prediction.py` — LogisticRegression + LOCO framework\n- `data/seshat/equinox_git/Equinox_on_GitHub_June9_2022.xlsx` — Seshat data\n\nCreate `scripts/expanded_nga_prediction.py` that:\n\n### 1. Use ALL 35 Seshat NGAs\nThe Seshat dataset has 35 NGAs. Each NGA is a geographic region with its own time series. Instead of aggregating into 12 civilizations, treat each NGA as an independent observation.\n\nThe 35 NGAs are: Kachi Plain, Sogdiana, Middle Yellow River Valley, Southern China Hills, North Colombia, Lowland Andes, Upper Egypt, Cuzco, Yemeni Coastal Plain, Chuuk Islands, Paris Basin, Deccan, Ghanaian Coast, Crete, Big Island Hawaii, Kapuasi Basin, Central Java, Galilee, Middle Ganga, Garo Hills, Southern Mesopotamia, Susiana, Iceland, Latium, Kansai, Cambodian Basin, Niger Inland Delta, Orkhon Valley, Valley of Oaxaca, Basin of Mexico, Oro PNG, Lena River Valley, Konya Plain, Cahokia, Finger Lakes\n\n### 2. Define Collapse Events for ALL NGAs\nFor each NGA, define collapse/repair events based on the Seshat polity data:\n- A 'collapse' occurs when a polity ends (Date.To in Polities sheet) and a new one begins\n- Or when there's a significant gap in the time series\n- Also use the repair_schedule events for the 12 mapped civilizations\n\nAlternative: Use the Seshat 'Polities' sheet to identify polity transitions as collapse events:\n- For each NGA, get all polities sorted by Date.From\n- A 'transition' occurs at each polity boundary\n- Label timepoints within 10 steps before a transition as 'collapse imminent'\n\n### 3. Feature Extraction (same as real_data_direct_prediction.py)\nExtract features from real Seshat variables:\n- Levels: Gov, Infra, Hier, Info, Money, MilLev, ReligLev, PolPop, PolTerr, CapPop, AdmLev\n- Rates of change (5, 10, 25 step windows)\n- Ratios and composite indices\n- Temporal features (years_since_event, trend, volatility)\n\n### 4. Leave-One-NGA-Out (LONO) Cross-Validation\n- 35-fold CV: train on 34 NGAs, predict on 1 held-out\n- This gives much more training data per fold (~3400 samples vs ~1100)\n- Report per-NGA C-index and overall mean\n\n### 5. Compare models:\n- Logistic regression (L2)\n- Gradient boosting (now with more data: 100 trees, depth 3)\n- Random forest (50 trees, depth 4)\n- Random baseline\n\n### 6. Also analyze: which NGAs are most/least predictable?\nGroup results by region (Africa, Europe, Asia, Americas, Oceania) to see if prediction quality varies by geography.\n\n### 7. Output to `results/expanded_nga_prediction.json`\nInclude:\n- Overall C-index for each model\n- Per-NGA results\n- Feature importance\n- Regional breakdown\n- Comparison with 12-civilization results\n\n### Implementation Notes:\n- Use pandas + openpyxl + numpy only\n- Some NGAs may have very sparse data — set a minimum threshold (e.g., >20 data points) and skip NGAs below it\n- Handle missing data with forward fill + masking\n- Print progress for each NGA\n- Script must be runnable: `python scripts/expanded_nga_prediction.py`\n\n---\n**Output:**\nWrite your findings to exactly this path: /home/xieguiawu/Desktop/ML/Formalized-Chinese-History/.pi-subagents/artifacts/outputs/b2075fa6/results/expanded_nga_prediction.json\nThis path is authoritative for this run.\nIgnore any other output filename or output path mentioned elsewhere, including output destinations in the base agent prompt, system prompt, or task instructions.",
+  "exitCode": 1,
+  "usage": {
+    "input": 35431,
+    "output": 2063,
+    "cacheRead": 78720,
+    "cacheWrite": 0,
+    "cost": 0,
+    "turns": 5
+  },
+  "model": "opencode-go/deepseek-v4-pro:xhigh",
+  "attemptedModels": [
+    "gemini-2.5-flash:xhigh",
+    "opencode-go/deepseek-v4-pro:xhigh"
+  ],
+  "modelAttempts": [
+    {
+      "model": "gemini-2.5-flash:xhigh",
+      "success": false,
+      "exitCode": 1,
+      "error": "402: {\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits\",\"code\":402}",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "cost": 0,
+        "turns": 1
+      }
+    },
+    {
+      "model": "opencode-go/deepseek-v4-pro:xhigh",
+      "success": false,
+      "exitCode": 1,
+      "error": "<--- Last few GCs --->\n\n[190720:0x557462e82000]   260162 ms: Mark-Compact 3035.0 (3119.6) -> 3032.8 (3119.8) MB, pooled: 8 MB, 90.40 / 0.00 ms  (average mu = 0.279, current mu = 0.130) allocation failure; scavenge might not succeed\n[190720:0x557462e82000]   260303 ms: Mark-Compact 3033.3 (3120.3) -> 3033.3 (3120.1) MB, pooled: 8 MB, 128.41 / 0.00 ms  (average mu = 0.179, current mu = 0.086) allocation failure; scavenge might not succeed\n\n\n<--- JS stacktrace --->\n\nFATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory\n----- Native stack trace -----\n\n 1: 0x7faed66a9cae node::OOMErrorHandler(char const*, v8::OOMDetails const&) [/lib64/libnode.so.127]\n 2: 0x7faed88bebc4 v8::Utils::ReportOOMFailure(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [/lib64/libnode.so.127]\n 3: 0x7faed88beeba v8::internal::V8::FatalProcessOutOfMemory(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [/lib64/libnode.so.127]\n 4: 0x7faed8b089fb  [/lib64/libnode.so.127]\n 5: 0x7faed8b2370d v8::internal::Heap::CollectGarbage(v8::internal::AllocationSpace, v8::internal::GarbageCollectionReason, v8::GCCallbackFlags) [/lib64/libnode.so.127]\n 6: 0x7faed8afa13b v8::internal::HeapAllocator::AllocateRawWithLightRetrySlowPath(int, v8::internal::AllocationType, v8::internal::AllocationOrigin, v8::internal::AllocationAlignment) [/lib64/libnode.so.127]\n 7: 0x7faed8afa828 v8::internal::HeapAllocator::AllocateRawWithRetryOrFailSlowPath(int, v8::internal::AllocationType, v8::internal::AllocationOrigin, v8::internal::AllocationAlignment) [/lib64/libnode.so.127]\n 8: 0x7faed8ad54eb v8::internal::Factory::AllocateRaw(int, v8::internal::AllocationType, v8::internal::AllocationAlignment) [/lib64/libnode.so.127]\n 9: 0x7faed8ac4d1f v8::internal::FactoryBase<v8::internal::Factory>::NewRawTwoByteString(int, v8::internal::AllocationType) [/lib64/libnode.so.127]\n10: 0x7faed8aed09d v8::internal::Factory::NewStringFromTwoByte(unsigned short const*, int, v8::internal::AllocationType) [/lib64/libnode.so.127]\n11: 0x7faed8c6078b v8::internal::JsonStringifier::Stringify(v8::internal::Handle<v8::internal::Object>, v8::internal::Handle<v8::internal::Object>, v8::internal::Handle<v8::internal::Object>) [/lib64/libnode.so.127]\n12: 0x7faed8c607ec v8::internal::JsonStringify(v8::internal::Isolate*, v8::internal::Handle<v8::internal::Object>, v8::internal::Handle<v8::internal::Object>, v8::internal::Handle<v8::internal::Object>) [/lib64/libnode.so.127]\n13: 0x7faed8943b1a v8::internal::Builtin_JsonStringify(int, unsigned long*, v8::internal::Isolate*) [/lib64/libnode.so.127]\n14: 0x7fae7872c3b6",
+      "usage": {
+        "input": 35431,
+        "output": 2063,
+        "cacheRead": 78720,
+        "cacheWrite": 0,
+        "cost": 0,
+        "turns": 4
+      }
+    }
+  ],
+  "durationMs": 295771,
+  "toolCount": 7,
+  "error": "<--- Last few GCs --->\n\n[190720:0x557462e82000]   260162 ms: Mark-Compact 3035.0 (3119.6) -> 3032.8 (3119.8) MB, pooled: 8 MB, 90.40 / 0.00 ms  (average mu = 0.279, current mu = 0.130) allocation failure; scavenge might not succeed\n[190720:0x557462e82000]   260303 ms: Mark-Compact 3033.3 (3120.3) -> 3033.3 (3120.1) MB, pooled: 8 MB, 128.41 / 0.00 ms  (average mu = 0.179, current mu = 0.086) allocation failure; scavenge might not succeed\n\n\n<--- JS stacktrace --->\n\nFATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory\n----- Native stack trace -----\n\n 1: 0x7faed66a9cae node::OOMErrorHandler(char const*, v8::OOMDetails const&) [/lib64/libnode.so.127]\n 2: 0x7faed88bebc4 v8::Utils::ReportOOMFailure(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [/lib64/libnode.so.127]\n 3: 0x7faed88beeba v8::internal::V8::FatalProcessOutOfMemory(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [/lib64/libnode.so.127]\n 4: 0x7faed8b089fb  [/lib64/libnode.so.127]\n 5: 0x7faed8b2370d v8::internal::Heap::CollectGarbage(v8::internal::AllocationSpace, v8::internal::GarbageCollectionReason, v8::GCCallbackFlags) [/lib64/libnode.so.127]\n 6: 0x7faed8afa13b v8::internal::HeapAllocator::AllocateRawWithLightRetrySlowPath(int, v8::internal::AllocationType, v8::internal::AllocationOrigin, v8::internal::AllocationAlignment) [/lib64/libnode.so.127]\n 7: 0x7faed8afa828 v8::internal::HeapAllocator::AllocateRawWithRetryOrFailSlowPath(int, v8::internal::AllocationType, v8::internal::AllocationOrigin, v8::internal::AllocationAlignment) [/lib64/libnode.so.127]\n 8: 0x7faed8ad54eb v8::internal::Factory::AllocateRaw(int, v8::internal::AllocationType, v8::internal::AllocationAlignment) [/lib64/libnode.so.127]\n 9: 0x7faed8ac4d1f v8::internal::FactoryBase<v8::internal::Factory>::NewRawTwoByteString(int, v8::internal::AllocationType) [/lib64/libnode.so.127]\n10: 0x7faed8aed09d v8::internal::Factory::NewStringFromTwoByte(unsigned short const*, int, v8::internal::AllocationType) [/lib64/libnode.so.127]\n11: 0x7faed8c6078b v8::internal::JsonStringifier::Stringify(v8::internal::Handle<v8::internal::Object>, v8::internal::Handle<v8::internal::Object>, v8::internal::Handle<v8::internal::Object>) [/lib64/libnode.so.127]\n12: 0x7faed8c607ec v8::internal::JsonStringify(v8::internal::Isolate*, v8::internal::Handle<v8::internal::Object>, v8::internal::Handle<v8::internal::Object>, v8::internal::Handle<v8::internal::Object>) [/lib64/libnode.so.127]\n13: 0x7faed8943b1a v8::internal::Builtin_JsonStringify(int, unsigned long*, v8::internal::Isolate*) [/lib64/libnode.so.127]\n14: 0x7fae7872c3b6",
+  "transcriptPath": "/home/xieguiawu/Desktop/ML/Formalized-Chinese-History/.pi-subagents/artifacts/b2075fa6_hephaestus_1_transcript.jsonl",
+  "skills": [
+    "graphify"
+  ],
+  "timestamp": 1783228809460
+}

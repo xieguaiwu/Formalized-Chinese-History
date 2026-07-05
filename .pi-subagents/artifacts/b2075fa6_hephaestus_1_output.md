@@ -1,0 +1,1 @@
+Now let me check more polity data to understand the regions/geography:
