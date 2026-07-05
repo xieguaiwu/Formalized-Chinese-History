@@ -86,7 +86,47 @@ uv sync --group cloud
 uv sync --dev
 ```
 
-### 3.6 环境验证 — Verify Your Setup
+### 3.6 安装 Pre-commit — Install Pre-commit Hooks
+
+项目使用 [pre-commit](https://pre-commit.com/) 在每次 `git commit` 前自动运行代码检查（Ruff lint+format、Mypy 类型检查、基础文件校验）。详见 `.pre-commit-config.yaml`。
+
+The project uses [pre-commit](https://pre-commit.com/) to automatically run code checks (Ruff lint+format, Mypy type checking, basic file validation) before every `git commit`. See `.pre-commit-config.yaml` for details.
+
+```bash
+# 安装 pre-commit（如尚未安装）
+# Install pre-commit (if not already installed)
+uv sync --group dev
+
+# 安装 Git hooks
+# Install the Git hooks
+pre-commit install
+
+# 手动对所有文件运行（推荐初次安装后执行）
+# Run against all files manually (recommended after first install)
+pre-commit run --all-files
+
+# 仅对已暂存文件运行
+# Run on staged files only
+pre-commit run
+```
+
+**Hooks 说明 / Hook Details:**
+
+| Hook | 用途 / Purpose |
+|------|---------------|
+| `ruff` | Lint 检查并自动修复 / Lint check with auto-fix |
+| `ruff-format` | 代码格式化 / Code formatting |
+| `mypy` | 静态类型检查 / Static type checking |
+| `trailing-whitespace` | 删除行尾空格 / Remove trailing whitespace |
+| `end-of-file-fixer` | 确保文件以换行符结尾 / Ensure files end with newline |
+| `check-yaml` / `check-json` / `check-toml` | 验证配置文件语法 / Validate config file syntax |
+| `check-added-large-files` | 防止意外提交大文件 / Prevent accidental large file commits |
+| `check-merge-conflict` | 检查未解决的合并冲突 / Check for unresolved merge conflicts |
+
+> **注意 / Note:** 如果 pre-commit hook 自动修改了文件（例如 `ruff --fix`），你需要重新 `git add` 修改后的文件，然后再次提交。
+> If the pre-commit hook automatically modifies files (e.g., `ruff --fix`), you will need to `git add` the modified files again and re-commit.
+
+### 3.7 环境验证 — Verify Your Setup
 
 ```bash
 python -c "import fch; print(f'FCH v{fch.__version__}')"
@@ -238,17 +278,26 @@ tests/
 
 ### 5.4 Pre-commit Hooks
 
-我们使用 [pre-commit](https://pre-commit.com/) 确保每次提交前自动检查：
+项目根目录的 `.pre-commit-config.yaml` 定义了以下自动检查，每次提交前运行：
+
+The `.pre-commit-config.yaml` at the project root defines the following automated checks, run before every commit:
+
+| Hook | 配置 / Config |
+|------|--------------|
+| **Ruff** (lint) | `ruff --fix` — lint 检查并自动修复 |
+| **Ruff** (format) | `ruff format` — 代码格式化 |
+| **Mypy** | `mypy --ignore-missing-imports` — 静态类型检查 |
+| **通用检查** | `trailing-whitespace`, `end-of-file-fixer`, `check-yaml`, `check-json`, `check-toml`, `check-added-large-files`, `check-merge-conflict` |
 
 ```bash
-# 安装 pre-commit hooks
+# 安装 pre-commit hooks（参见第 3.6 节）
+# Install pre-commit hooks (see Section 3.6)
 pre-commit install
 
 # 手动对所有文件运行
+# Run against all files manually
 pre-commit run --all-files
 ```
-
-**Pre-commit 配置（由维护者维护）：** 每次提交前将运行 Ruff（lint + format）、Mypy 和基础 pytest。
 
 *注意：`.git/hooks/pre-commit.sample` 是 Git 示例，不是项目配置。请勿启用。*
 

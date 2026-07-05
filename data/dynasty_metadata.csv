@@ -1,0 +1,78 @@
+dynasty,canonical_name,era_name,era_name_chinese,start_year,end_year,emperor,notes
+Qin,秦,Qin,秦,-221,-207,Qin Shi Huang 秦始皇,No era name system (年号始于汉武帝)
+Western Han,西汉,Jianyuan,建元,-140,-135,Emperor Wu 汉武帝,First era name in Chinese history
+Western Han,西汉,Yuanshou,元狩,-122,-117,Emperor Wu 汉武帝,
+Western Han,西汉,Taichu,太初,-104,-101,Emperor Wu 汉武帝,Calendar reform
+Western Han,西汉,Zhenghe,征和,-92,-89,Emperor Wu 汉武帝,
+Western Han,西汉,Benshi,本始,-73,-70,Emperor Xuan 汉宣帝,Zhongxing restoration
+Western Han,西汉,Shenjue,神爵,-61,-58,Emperor Xuan 汉宣帝,
+Eastern Han,东汉,Jianwu,建武,25,56,Emperor Guangwu 汉光武帝,Restoration of Han
+Eastern Han,东汉,Yongping,永平,58,75,Emperor Ming 汉明帝,
+Eastern Han,东汉,Yongyuan,永元,89,105,Emperor He 汉和帝,
+Eastern Han,东汉,Yongchu,永初,107,113,Emperor An 汉安帝,
+Eastern Han,东汉,Jianning,建宁,168,172,Emperor Ling 汉灵帝,
+Eastern Han,东汉,Zhongping,中平,184,189,Emperor Ling 汉灵帝,Yellow Turban Rebellion
+Eastern Han,东汉,Jianan,建安,196,220,Emperor Xian 汉献帝,Last era of Eastern Han
+Western Jin,西晋,Taishi,泰始,265,274,Emperor Wu 晋武帝,Unification of Three Kingdoms
+Western Jin,西晋,Taikang,太康,280,289,Emperor Wu 晋武帝,
+Western Jin,西晋,Yuankang,元康,291,299,Emperor Hui 晋惠帝,
+Sui,隋,Kaihuang,开皇,581,600,Emperor Wen 隋文帝,Reunification after division
+Sui,隋,Daye,大业,605,618,Emperor Yang 隋炀帝,Grand Canal era
+Tang,唐,Wude,武德,618,626,Emperor Gaozu 唐高祖,Founding of Tang
+Tang,唐,Zhenguan,贞观,627,649,Emperor Taizong 唐太宗,Chenguan golden age
+Tang,唐,Tianshou,天授,690,692,Empress Wu 武则天,Zhou dynasty interregnum
+Tang,唐,Shenlong,神龙,705,707,Emperor Zhongzong 唐中宗,Restoration of Tang
+Tang,唐,Kaiyuan,开元,713,741,Emperor Xuanzong 唐玄宗,Kaiyuan golden age
+Tang,唐,Tianbao,天宝,742,756,Emperor Xuanzong 唐玄宗,An Lushan Rebellion
+Tang,唐,Dali,大历,766,779,Emperor Daizong 唐代宗,
+Tang,唐,Zhenyuan,贞元,785,805,Emperor Dezong 唐德宗,
+Tang,唐,Yuanhe,元和,806,820,Emperor Xianzong 唐宪宗,Yuanhe restoration
+Tang,唐,Huichang,会昌,841,846,Emperor Wuzong 唐武宗,
+Tang,唐,Dazhong,大中,847,860,Emperor Xuanzong 唐宣宗,
+Tang,唐,Qianfu,乾符,874,879,Emperor Xizong 唐僖宗,Huang Chao Rebellion
+Northern Song,北宋,Jianlong,建隆,960,963,Emperor Taizu 宋太祖,Founding of Song
+Northern Song,北宋,Kaibao,开宝,968,976,Emperor Taizu 宋太祖,
+Northern Song,北宋,Jingde,景德,1004,1007,Emperor Zhenzong 宋真宗,
+Northern Song,北宋,Qingli,庆历,1041,1048,Emperor Renzong 宋仁宗,
+Northern Song,北宋,Jiayou,嘉祐,1056,1063,Emperor Renzong 宋仁宗,
+Northern Song,北宋,Xining,熙宁,1068,1077,Emperor Shenzong 宋神宗,Wang Anshi reforms
+Northern Song,北宋,Yuanfeng,元丰,1078,1085,Emperor Shenzong 宋神宗,
+Northern Song,北宋,Yuanyou,元祐,1086,1094,Emperor Zhezong 宋哲宗,
+Northern Song,北宋,Xuanhe,宣和,1119,1125,Emperor Huizong 宋徽宗,
+Northern Song,北宋,Jingkang,靖康,1126,1127,Emperor Qinzong 宋钦宗,Jingkang Incident
+Southern Song,南宋,Jianyan,建炎,1127,1130,Emperor Gaozong 宋高宗,Establishment of Southern Song
+Southern Song,南宋,Shaoxing,绍兴,1131,1162,Emperor Gaozong 宋高宗,
+Southern Song,南宋,Chunxi,淳熙,1174,1189,Emperor Xiaozong 宋孝宗,
+Southern Song,南宋,Jiading,嘉定,1208,1224,Emperor Ningzong 宋宁宗,
+Southern Song,南宋,Chunyou,淳祐,1241,1252,Emperor Lizong 宋理宗,
+Southern Song,南宋,Dexiang,德祐,1275,1276,Emperor Gong 宋恭帝,
+Southern Song,南宋,Xiangxing,祥兴,1278,1279,Emperor Bing 宋帝昺,Last era before Mongol conquest
+Liao,辽,Shence,神册,916,922,Emperor Taizu 辽太祖,Founding of Khitan Liao
+Liao,辽,Huitong,会同,938,947,Emperor Taizong 辽太宗,
+Liao,辽,Tonghe,统和,983,1012,Emperor Shengzong 辽圣宗,
+Liao,辽,Chongxi,重熙,1032,1055,Emperor Xingzong 辽兴宗,
+Liao,辽,Baoda,保大,1121,1125,Emperor Tianzuo 辽天祚帝,Collapse of Liao
+Yuan,元,Zhongtong,中统,1260,1264,Kublai Khan 忽必烈,
+Yuan,元,Zhiyuan,至元,1264,1294,Kublai Khan 忽必烈,Yuan dynasty proclaimed 1271
+Yuan,元,Dada,大德,1297,1307,Emperor Chengzong 元成宗,
+Yuan,元,Yanyou,延祐,1314,1320,Emperor Renzong 元仁宗,
+Yuan,元,Zhizheng,至正,1341,1368,Emperor Huizong 元惠宗,Red Turban Rebellion
+Ming,明,Hongwu,洪武,1368,1398,Emperor Taizu 明太祖,Founding of Ming
+Ming,明,Yongle,永乐,1403,1424,Emperor Chengzu 明成祖,Zheng He voyages
+Ming,明,Xuande,宣德,1426,1435,Emperor Xuanzong 明宣宗,
+Ming,明,Chenghua,成化,1465,1487,Emperor Xianzong 明宪宗,
+Ming,明,Hongzhi,弘治,1488,1505,Emperor Xiaozong 明孝宗,
+Ming,明,Jiajing,嘉靖,1522,1566,Emperor Shizong 明世宗,
+Ming,明,Longqing,隆庆,1567,1572,Emperor Muzong 明穆宗,
+Ming,明,Wanli,万历,1573,1620,Emperor Shenzong 明神宗,Ming decline
+Ming,明,Chongzhen,崇祯,1628,1644,Emperor Sizong 明思宗,Last Ming emperor
+Qing,清,Shunzhi,顺治,1644,1661,Emperor Shizu 清世祖,Manchu conquest
+Qing,清,Kangxi,康熙,1662,1722,Emperor Shengzu 清圣祖,Longest reigning emperor
+Qing,清,Yongzheng,雍正,1723,1735,Emperor Shizong 清世宗,
+Qing,清,Qianlong,乾隆,1736,1795,Emperor Gaozong 清高宗,Last golden age
+Qing,清,Jiaqing,嘉庆,1796,1820,Emperor Renzong 清仁宗,
+Qing,清,Daoguang,道光,1821,1850,Emperor Xuanzong 清宣宗,Opium War (1840)
+Qing,清,Xianfeng,咸丰,1851,1861,Emperor Wenzong 清文宗,Taiping Rebellion
+Qing,清,Tongzhi,同治,1862,1874,Emperor Muzong 清穆宗,Tongzhi Restoration
+Qing,清,Guangxu,光绪,1875,1908,Emperor Dezong 清德宗,Hundred Days Reform
+Qing,清,Xuantong,宣统,1909,1912,Emperor Xundi 清末帝,End of imperial China

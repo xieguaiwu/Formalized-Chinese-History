@@ -10,28 +10,216 @@ from fch.data.ctext import CTEXTClient
 from fch.utils.config import config
 from fch.utils.logging import setup_logging
 
+# ---------------------------------------------------------------------------
+# Dynasty registry — maps short, user-facing names to canonical info.
+# ---------------------------------------------------------------------------
+DYNASTY_MAP: dict[str, dict[str, str]] = {
+    "shi-ji": {
+        "name": "史記",
+        "name_en": "Records of the Grand Historian",
+        "dynasty": "先秦—西漢",
+        "urn": "ctp:shi-ji",
+    },
+    "han": {
+        "name": "漢書",
+        "name_en": "Book of Han",
+        "dynasty": "西漢",
+        "urn": "ctp:han-shu",
+    },
+    "hou-han": {
+        "name": "後漢書",
+        "name_en": "Book of Later Han",
+        "dynasty": "東漢",
+        "urn": "ctp:hou-han-shu",
+    },
+    "san-guo": {
+        "name": "三國志",
+        "name_en": "Records of the Three Kingdoms",
+        "dynasty": "三國",
+        "urn": "ctp:san-guo-zhi",
+    },
+    "jin": {
+        "name": "晉書",
+        "name_en": "Book of Jin",
+        "dynasty": "晉",
+        "urn": "ctp:jin-shu",
+    },
+    "song": {
+        "name": "宋書",
+        "name_en": "Book of Liu Song",
+        "dynasty": "劉宋",
+        "urn": "ctp:song-shu",
+    },
+    "nan-qi": {
+        "name": "南齊書",
+        "name_en": "Book of Southern Qi",
+        "dynasty": "南齊",
+        "urn": "ctp:nan-qi-shu",
+    },
+    "liang": {
+        "name": "梁書",
+        "name_en": "Book of Liang",
+        "dynasty": "梁",
+        "urn": "ctp:liang-shu",
+    },
+    "chen": {
+        "name": "陳書",
+        "name_en": "Book of Chen",
+        "dynasty": "陳",
+        "urn": "ctp:chen-shu",
+    },
+    "wei": {
+        "name": "魏書",
+        "name_en": "Book of Northern Wei",
+        "dynasty": "北魏",
+        "urn": "ctp:wei-shu",
+    },
+    "bei-qi": {
+        "name": "北齊書",
+        "name_en": "Book of Northern Qi",
+        "dynasty": "北齊",
+        "urn": "ctp:bei-qi-shu",
+    },
+    "zhou": {
+        "name": "周書",
+        "name_en": "Book of Northern Zhou",
+        "dynasty": "北周",
+        "urn": "ctp:zhou-shu",
+    },
+    "sui": {
+        "name": "隋書",
+        "name_en": "Book of Sui",
+        "dynasty": "隋",
+        "urn": "ctp:sui-shu",
+    },
+    "nan-shi": {
+        "name": "南史",
+        "name_en": "History of Southern Dynasties",
+        "dynasty": "南朝",
+        "urn": "ctp:nan-shi",
+    },
+    "bei-shi": {
+        "name": "北史",
+        "name_en": "History of Northern Dynasties",
+        "dynasty": "北朝",
+        "urn": "ctp:bei-shi",
+    },
+    "jiu-tang": {
+        "name": "舊唐書",
+        "name_en": "Old Book of Tang",
+        "dynasty": "唐",
+        "urn": "ctp:jiu-tang-shu",
+    },
+    "tang": {
+        "name": "新唐書",
+        "name_en": "New Book of Tang",
+        "dynasty": "唐",
+        "urn": "ctp:xin-tang-shu",
+    },
+    "xin-tang": {
+        "name": "新唐書",
+        "name_en": "New Book of Tang",
+        "dynasty": "唐",
+        "urn": "ctp:xin-tang-shu",
+    },
+    "jiu-wu-dai": {
+        "name": "舊五代史",
+        "name_en": "Old History of the Five Dynasties",
+        "dynasty": "五代",
+        "urn": "ctp:jiu-wu-dai-shi",
+    },
+    "wu-dai": {
+        "name": "新五代史",
+        "name_en": "New History of the Five Dynasties",
+        "dynasty": "五代",
+        "urn": "ctp:xin-wu-dai-shi",
+    },
+    "xin-wu-dai": {
+        "name": "新五代史",
+        "name_en": "New History of the Five Dynasties",
+        "dynasty": "五代",
+        "urn": "ctp:xin-wu-dai-shi",
+    },
+    "song-shi": {
+        "name": "宋史",
+        "name_en": "History of Song",
+        "dynasty": "宋",
+        "urn": "ctp:song-shi",
+    },
+    "liao": {
+        "name": "遼史",
+        "name_en": "History of Liao",
+        "dynasty": "遼",
+        "urn": "ctp:liao-shi",
+    },
+    "jin-shi": {
+        "name": "金史",
+        "name_en": "History of Jin",
+        "dynasty": "金",
+        "urn": "ctp:jin-shi",
+    },
+    "yuan": {
+        "name": "元史",
+        "name_en": "History of Yuan",
+        "dynasty": "元",
+        "urn": "ctp:yuan-shi",
+    },
+    "ming": {
+        "name": "明史",
+        "name_en": "History of Ming",
+        "dynasty": "明",
+        "urn": "ctp:ming-shi",
+    },
+}
+
+
+def _resolve_dynasty(name: str) -> dict[str, str]:
+    """Look up a dynasty by short name; raise click.BadParameter on miss."""
+    info = DYNASTY_MAP.get(name.lower())
+    if info is None:
+        candidates = ", ".join(sorted(DYNASTY_MAP))
+        raise click.BadParameter(
+            f"Unknown dynasty '{name}'. "
+            f"Available: {candidates}"
+        )
+    return info
+
+
+# ---------------------------------------------------------------------------
+# Root CLI
+# ---------------------------------------------------------------------------
+
 
 @click.group()
-@click.option("--config", "config_path", default=None, help="Path to config YAML")
-@click.option("--log-level", default="INFO", help="Logging level")
+@click.option("--config", "config_path", default=None, help="Path to config YAML / 配置文件路径")
+@click.option("--log-level", default="INFO", help="Logging level / 日志级别")
 def cli(config_path: Optional[str], log_level: str) -> None:
-    """FCH — Formalized Chinese History: Corpus-Driven Detection of Ultrastable Structural Cycles."""
+    """FCH — Formalized Chinese History: Corpus-Driven Detection of Ultrastructural
+    Structural Cycles.
+
+    形式化中国史 — 基于语料库的超稳定结构周期检测。
+    """
     setup_logging(level=log_level)
 
 
+# ---------------------------------------------------------------------------
+# Existing top-level commands (unchanged behaviour)
+# ---------------------------------------------------------------------------
+
+
 @cli.command()
-@click.option("--source", "-s", default="han-shu", help="Source name (han-shu, xin-tang-shu, ...)")
-@click.option("--output", "-o", default="data/raw/corpus", help="Output directory")
-@click.option("--dry-run", is_flag=True, help="Only show what would be fetched")
+@click.option("--source", "-s", default="han-shu", help="Source name (han-shu, xin-tang-shu, ...) / 来源名称")
+@click.option("--output", "-o", default="data/raw/corpus", help="Output directory / 输出目录")
+@click.option("--dry-run", is_flag=True, help="Only show what would be fetched / 仅预览")
 def fetch(source: str, output: str, dry_run: bool) -> None:
-    """Fetch historical texts from CTEXT API."""
+    """Fetch historical texts from CTEXT API / 从 CTEXT API 获取历史文本."""
     from fch.utils.logging import log
 
     client = CTEXTClient()
     urn = f"ctp:{source}"
 
     chapters = client.fetch_toc(urn)
-    click.echo(f"Found {len(chapters)} chapters in {source}")
+    click.echo(f"Found {len(chapters)} chapters in {source} / 找到 {len(chapters)} 章")
 
     if dry_run:
         for ch in chapters[:20]:
@@ -50,13 +238,14 @@ def fetch(source: str, output: str, dry_run: bool) -> None:
         out_path.write_text(text, encoding="utf-8")
         count += 1
 
-    log.info("Fetch complete", source=source, chapters=count)
-    click.echo(f"Fetched {count} chapters → {output}/")
+    log.info("Fetch complete — source=%s, chapters=%d", source, count)
+    click.echo(f"Fetched {count} chapters → {output}/ / 已获取 {count} 章")
 
 
 @cli.command()
 def demo_offline() -> None:
-    """Run offline demo with embedded classical Chinese text — no API needed."""
+    """Run offline demo with embedded classical Chinese text — no API needed.
+    离线演示 — 使用内置古文样本，无需 API。"""
     click.echo("=== FCH Offline Demo ===\n")
 
     # Embedded classical Chinese samples from 漢書
@@ -166,7 +355,8 @@ def demo_offline() -> None:
 
 @cli.command()
 def demo_model() -> None:
-    """Run a minimal NumPyro model demo with synthetic data."""
+    """Run a minimal NumPyro model demo with synthetic data.
+    使用合成数据运行 NumPyro 模型演示。"""
     try:
         import jax
         import jax.numpy as jnp
@@ -254,7 +444,7 @@ def demo_model() -> None:
 
 @cli.command()
 def status() -> None:
-    """Show project status and hardware info."""
+    """Show project status and hardware info / 显示项目状态和硬件信息."""
     import sys
     import platform
 
@@ -298,6 +488,96 @@ def _fmt_size(n: int) -> str:
             return f"{n:.1f} {unit}"
         n /= 1024
     return f"{n:.1f} TB"
+
+
+# ---------------------------------------------------------------------------
+# NLP subcommand group
+# ---------------------------------------------------------------------------
+
+
+@cli.group()
+def nlp() -> None:
+    """NLP extraction commands / NLP 提取命令组.
+
+    Extract named entities, events, and relations from classical Chinese
+    historical texts. 从中国古代历史文本中提取命名实体、事件和关系。
+    """
+
+
+@nlp.command("extract")
+@click.option(
+    "--dynasty", "-d",
+    required=True,
+    help="Dynasty short name (e.g. han, tang, ming) / 朝代简称",
+)
+@click.option(
+    "--output", "-o",
+    default="data/raw/corpus",
+    show_default=True,
+    help="Output directory / 输出目录",
+)
+@click.option(
+    "--dry-run",
+    is_flag=True,
+    help="Only show what would be fetched / 仅预览",
+)
+def extract(dynasty: str, output: str, dry_run: bool) -> None:
+    """Extract historical text from CTEXT API for a dynasty.
+
+    Example:
+        fch nlp extract --dynasty han --output ./output
+        fch nlp extract --dynasty tang --output ./output
+
+    从 CTEXT API 中提取指定朝代的历史文本。
+    """
+    from fch.utils.logging import log
+
+    info = _resolve_dynasty(dynasty)
+    urn = info["urn"]
+    display = f"{info['name']} ({info['name_en']}) [{info.get('dynasty', '')}]"
+
+    click.echo(
+        f"Target: {display}\n"
+        f"URN:    {urn}\n"
+        f"Output: {output}/"
+    )
+
+    client = CTEXTClient()
+    chapters = client.fetch_toc(urn)
+    click.echo(f"Chapters found: {len(chapters)} / 章节数: {len(chapters)}")
+
+    if dry_run:
+        for i, ch in enumerate(chapters):
+            click.echo(f"  [{i+1:3d}] {ch['title']}")
+        return
+
+    out_dir = Path(output)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    count = 0
+    for ch in chapters:
+        text = client.fetch_text(ch["urn"])
+        safe_name = ch["title"].replace("/", "_")
+        out_path = out_dir / f"{safe_name}.txt"
+        out_path.write_text(text, encoding="utf-8")
+        count += 1
+
+    log.info("NLP extract complete — dynasty=%s, urn=%s, chapters=%d", dynasty, urn, count)
+    click.echo(f"Done — {count} chapters saved to {output}/ / 已完成 — {count} 章已保存")
+
+
+@nlp.command("list-dynasties")
+def list_dynasties() -> None:
+    """List all available dynasties in the 24 Histories / 列出二十四史中所有可用的朝代."""
+    click.echo("=== 二十四史 — Available Dynasties / 可用朝代 ===\n")
+    click.echo(f"{'Short':<14} {'Name':<12} {'English':<40} {'Dynasty'}")
+    click.echo("-" * 85)
+    for key, info in DYNASTY_MAP.items():
+        click.echo(
+            f"{key:<14} {info['name']:<12} {info['name_en']:<40} {info.get('dynasty', ''):<12}"
+        )
+    click.echo("\nUsage: fch nlp extract --dynasty <short-name>")
+    click.echo("示例:  fch nlp extract --dynasty han\n")
 
 
 if __name__ == "__main__":

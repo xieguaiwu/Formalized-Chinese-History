@@ -61,10 +61,14 @@ cloud = [
     "jax[cuda12]>=0.4.30",
 ]
 
+[project.scripts]
+fch = "fch.cli:cli"
+
 [tool.uv]
 dev-dependencies = [
     "pytest>=8.3",
     "pytest-cov>=5.0",
+    "hypothesis>=6.100",
     "mypy>=1.11",
     "ruff>=0.5",
 ]

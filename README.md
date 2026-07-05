@@ -24,3 +24,44 @@ See `results/RALPH_LOOP_1_REPORT.md` for full experimental report.
 - Real NLP pipeline (CTEXT API → SikuBERT)
 - Multi-chain MCMC inference
 - Full 5D hierarchical SSM
+
+## Docker
+
+### Prerequisites
+- Docker Engine 24+ and Docker Compose v2
+- At least 4 GB RAM allocated to Docker
+
+### Quick Start
+
+```bash
+# Copy and edit environment variables
+cp .env.example .env
+
+# Start Neo4j
+ docker compose up -d
+
+# Verify health
+ docker compose ps
+
+# View logs
+ docker compose logs -f neo4j
+
+# Stop
+ docker compose down
+```
+
+The Neo4j browser UI is available at `http://localhost:7474`.
+Default credentials: `neo4j` / `changeme` (override via `.env`).
+
+### Environment Variables
+
+| Variable          | Default       | Description           |
+|-------------------|---------------|-----------------------|
+| `NEO4J_USER`      | `neo4j`       | Neo4j database user   |
+| `NEO4J_PASSWORD`  | `changeme`    | Neo4j database password |
+| `NEO4J_URI`       | `bolt://localhost:7687` | Neo4j Bolt connection URI |
+
+### Persistence
+
+Data and logs persist in Docker named volumes (`neo4j_data`, `neo4j_logs`).
+To reset: `docker compose down -v`.

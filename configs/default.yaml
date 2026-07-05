@@ -122,3 +122,9 @@ compute:
   # Cloud server when available
   remote_host: "<SERVER_IP_REDACTED>"
   remote_port: 14912
+
+neo4j:
+  uri: "bolt://localhost:7687"
+  user: "neo4j"
+  password: "changeme"
+  database: "neo4j"
