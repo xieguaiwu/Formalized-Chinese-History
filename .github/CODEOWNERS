@@ -1,0 +1,31 @@
+# CODEOWNERS: Module ownership for Formalized Chinese History
+# Each line is a file pattern followed by one or more owners.
+# Order matters: last matching pattern takes precedence.
+
+# Default owner (project maintainer)
+* @xieguaiwu
+
+# Core package
+/fch/ @xieguaiwu
+/fch/model/ @xieguaiwu
+/fch/nlp/ @xieguaiwu
+/fch/kg/ @xieguaiwu
+/fch/data/ @xieguaiwu
+/fch/cli.py @xieguaiwu
+
+# Scripts
+/scripts/ @xieguaiwu
+
+# Tests
+/tests/ @xieguaiwu
+
+# Documentation
+/*.md @xieguaiwu
+/docs/ @xieguaiwu
+
+# Configuration
+/configs/ @xieguaiwu
+/pyproject.toml @xieguaiwu
+
+# CI/CD
+/.github/ @xieguaiwu

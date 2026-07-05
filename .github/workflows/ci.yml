@@ -1,0 +1,44 @@
+# CI workflow for Formalized Chinese History (FCH)
+#
+# Runs on push to master/develop and pull requests.
+# Installs core dependencies only (no optional groups) for fast CI.
+# Uses uv for package management and caching.
+
+name: CI
+
+on:
+  push:
+    branches: [master, develop]
+  pull_request:
+    branches: [master, develop]
+
+jobs:
+  ci:
+    name: Lint, type-check, and test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "latest"
+          enable-cache: true
+          cache-suffix: "v1"
+
+      - name: Set up Python 3.11
+        run: uv python install 3.11
+
+      - name: Install core dependencies
+        run: uv sync --no-dev
+
+      - name: Run ruff check
+        run: uv run ruff check .
+
+      - name: Run mypy
+        run: uv run mypy fch/ --ignore-missing-imports
+
+      - name: Run pytest
+        run: uv run pytest
