@@ -35,3 +35,15 @@
 - [ ] 在知乎/Twitter 发布项目宣传
 - [ ] 寻找第一个外部贡献者
 - [ ] 补充更多 Good First Issues
+
+---
+
+## 2026-07-24: Macro Multi-Model Extension Spec
+
+- [x] `specs/MACRO_MULTI_MODEL_PREDICTION.md` — 完整设计文档（40KB）
+  - 6 个新理论的形式化方案（Allen, Kaldor, Pasinetti, Sraffa, Yang, Marx）
+  - 多国面板数据管道设计（PWT + WID + Maddison + KOF）
+  - 层次贝叶斯跨国 SSM 架构
+  - 结构性消融实验矩阵（6 个实验）
+  - 多理论集成预测系统（BMA + 动态权重 + 分歧预警）
+- [x] `ROADMAP.md` — 增加 Phase 0.5: Macro-Economics Theory Extension

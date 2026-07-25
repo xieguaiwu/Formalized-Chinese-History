@@ -86,6 +86,45 @@ DSGE/SSM experiments for integrating macroeconomic dynamics with historical coll
 
 ---
 
+## 🗺️ Phase 0.5: Macro-Economics Theory Extension (Q3 2026–Q4 2026)
+
+*Extend the `macro/` module from 4 theories to 10, add multi-country panel data, build ensemble prediction system.*
+
+> 📋 **Full specification:** [`specs/MACRO_MULTI_MODEL_PREDICTION.md`](specs/MACRO_MULTI_MODEL_PREDICTION.md)
+
+### New Theories to Formalize (6 additions)
+| # | Theory | Core Mechanism | Key Test |
+|---|--------|---------------|----------|
+| 4 | **Allen Modified Solow** | Class savings × low σ_KL | Translog posterior excludes σ=1 |
+| 5 | **Kaldor Growth** | Investment → Profit share (reverse of MPK) | Granger I/Y → P/Y |
+| 6 | **Pasinetti Theorem** | r = g/s_K (no production function needed) | WAIC vs. MPK models |
+| 7 | **Sraffian Classical** | Wage-profit frontier (no aggregate capital) | Nested test: MPK edge unnecessary? |
+| 8 | **Yang Xiaokai** | Transaction efficiency → Specialization (regime-switch) | Bimodality in low-τ countries |
+| 9 | **Marx FROP** | c/v ↑ → r ↓ (endogenous crisis regime) | Posterior of γ_tech > 0? |
+
+### Data Pipeline
+- [ ] **Penn World Table 10.01** — 183 countries, K/Y, φ_K, Y/L, g
+- [ ] **World Inequality Database** — 80 countries, functional income distribution
+- [ ] **Maddison Project DB** — 169 countries, long-run GDP pc
+- [ ] **KOF Globalization Index** — 203 countries, τ proxy for Yang model
+- [ ] **Allen UK 1760–1913** — digitize from paper appendix
+
+### Experiments
+- [ ] **E1: UK Historical** — Reproduce Allen (2009) with MCMC (not calibration)
+- [ ] **E2: Cross-Country Distribution** — Allen vs. Kaldor vs. Pasinetti WAIC ranking
+- [ ] **E3: Profit Rate Determination** — MPK vs. Sraffian nested test
+- [ ] **E4: Specialization Thresholds** — Yang regime-switching vs. Solow smooth
+- [ ] **E5: Falling Rate of Profit** — Marx γ_tech posterior
+- [ ] **E6: All-Theory Bakeoff** — 10 theories on 50+ countries
+
+### Prediction System
+- [ ] **BMA ensemble** with dynamic WAIC-based weights
+- [ ] **Rolling-window validation** (10-year backtest, 2014–2023)
+- [ ] **Theory-disagreement early-warning** signals
+- [ ] **Per-country 1Y/3Y/5Y forecasts** (GDP growth, φ_K, crisis probability)
+
+---
+
 ## 🗺️ Phase 1: NLP Pipeline (Q3 2026)
 
 *Extract structured historical events from the Twenty-Four Histories (二十四史, ~40M classical Chinese characters).*
