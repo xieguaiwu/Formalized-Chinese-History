@@ -1,0 +1,422 @@
+{
+  "fch/__init__.py": {
+    "mtime": 1781533638.882607,
+    "ast_hash": "36808b6710585873dd95b9afd56551ae",
+    "semantic_hash": ""
+  },
+  "fch/cli.py": {
+    "mtime": 1783259807.9937327,
+    "ast_hash": "d98b4d61cbad236e97c738a9cf7b26b8",
+    "semantic_hash": ""
+  },
+  "fch/data/__init__.py": {
+    "mtime": 1781533725.3710258,
+    "ast_hash": "fe479f1655c5328a35ded572072f482b",
+    "semantic_hash": ""
+  },
+  "fch/data/ctext.py": {
+    "mtime": 1781533979.3242555,
+    "ast_hash": "f5aa566c889bd8f2f1d0fef09321bd7e",
+    "semantic_hash": ""
+  },
+  "fch/data/load_metadata.py": {
+    "mtime": 1783260103.8838308,
+    "ast_hash": "9cee70ef0077146ce50ccbf9f64bf840",
+    "semantic_hash": ""
+  },
+  "fch/data/schema.py": {
+    "mtime": 1781533673.4317744,
+    "ast_hash": "29d2ef1a231a0fcca5a7f64506ccd33c",
+    "semantic_hash": ""
+  },
+  "fch/kg/__init__.py": {
+    "mtime": 1781533933.7460346,
+    "ast_hash": "d796cefcd0f8585d12c42481a51381d4",
+    "semantic_hash": ""
+  },
+  "fch/model/__init__.py": {
+    "mtime": 1782489914.6961863,
+    "ast_hash": "a02ce4011f9f5823a74d08ea4d9fedbd",
+    "semantic_hash": ""
+  },
+  "fch/model/dynamics.py": {
+    "mtime": 1782489911.1171553,
+    "ast_hash": "e54f93d3c46e2d7ee9824eb5a693d934",
+    "semantic_hash": ""
+  },
+  "fch/model/repair_schedules.py": {
+    "mtime": 1783225282.4555283,
+    "ast_hash": "97d8d6ecf5206280d367e8b8ae9319ed",
+    "semantic_hash": ""
+  },
+  "fch/model/theory_dynamics.py": {
+    "mtime": 1783225767.6890116,
+    "ast_hash": "746e85a7cdf124b94b094c0ee18d553d",
+    "semantic_hash": ""
+  },
+  "fch/music/__init__.py": {
+    "mtime": 1783227185.6561942,
+    "ast_hash": "040c8894551c0efcf6482aca58216088",
+    "semantic_hash": ""
+  },
+  "fch/music/schopenhauer_engine.py": {
+    "mtime": 1783227296.6952465,
+    "ast_hash": "9e4af69295ee347a0072df8deb9904b1",
+    "semantic_hash": ""
+  },
+  "fch/nlp/__init__.py": {
+    "mtime": 1782489914.6961863,
+    "ast_hash": "bdb54c638e8b35d3b2887cd17d6973bf",
+    "semantic_hash": ""
+  },
+  "fch/timeseries/__init__.py": {
+    "mtime": 1781533950.8105323,
+    "ast_hash": "54c473446f15dcabff4baf1159c4dbba",
+    "semantic_hash": ""
+  },
+  "fch/utils/__init__.py": {
+    "mtime": 1781533816.5944674,
+    "ast_hash": "0b2ce90b5361f5dfdfc6f83b6ec5d7e8",
+    "semantic_hash": ""
+  },
+  "fch/utils/config.py": {
+    "mtime": 1781533673.4307742,
+    "ast_hash": "8ff390767046c88ff45e250a1609a1e7",
+    "semantic_hash": ""
+  },
+  "fch/utils/logging.py": {
+    "mtime": 1781533927.0610023,
+    "ast_hash": "6842202ab4adbd627237df9b3a44b465",
+    "semantic_hash": ""
+  },
+  "macro/data/fred_data.py": {
+    "mtime": 1782435343.87508,
+    "ast_hash": "3949f971ca734f7856883e738a15731a",
+    "semantic_hash": ""
+  },
+  "macro/main.py": {
+    "mtime": 1782435313.1180704,
+    "ast_hash": "dfb28aec745ffcaab1e7e3b489401885",
+    "semantic_hash": ""
+  },
+  "macro/models/dsge_ssm.py": {
+    "mtime": 1782435332.6088767,
+    "ast_hash": "e871fc5f7551faea8ae16622f9a2aa2f",
+    "semantic_hash": ""
+  },
+  "macro/models/macro_ssm_v2.py": {
+    "mtime": 1782436948.6696765,
+    "ast_hash": "a3e5af6ece1c2e64d3dab7708a42a7e6",
+    "semantic_hash": ""
+  },
+  "macro/run_experiment.py": {
+    "mtime": 1782435885.0228057,
+    "ast_hash": "c7f885e9a2cd0d7949220181c67ddddc",
+    "semantic_hash": ""
+  },
+  "main.py": {
+    "mtime": 1781533613.1234822,
+    "ast_hash": "77c1daa02b673dab28ce6e0032014ed1",
+    "semantic_hash": ""
+  },
+  "pyproject.toml": {
+    "mtime": 1783259756.8810353,
+    "ast_hash": "8b97b879359dd269ce1466056ceaa201",
+    "semantic_hash": ""
+  },
+  "scripts/bvar_estimation.py": {
+    "mtime": 1782446059.6038103,
+    "ast_hash": "284cee6f54574be19c761ba479df08aa",
+    "semantic_hash": ""
+  },
+  "scripts/civilization_ssm_full.py": {
+    "mtime": 1782490424.550596,
+    "ast_hash": "e38426d4e9e8705f935164908b9a3377",
+    "semantic_hash": ""
+  },
+  "scripts/civilization_ssm_v2.py": {
+    "mtime": 1782490424.550596,
+    "ast_hash": "d12f088cac038958bf165d268f54d381",
+    "semantic_hash": ""
+  },
+  "scripts/collapse_prediction.py": {
+    "mtime": 1783226089.7659874,
+    "ast_hash": "455adbca89f3839789cd85362c8ef955",
+    "semantic_hash": ""
+  },
+  "scripts/e5_v2_distinguishability.py": {
+    "mtime": 1783226705.9706807,
+    "ast_hash": "f6bc5c333d60a119288d1b3e63f4af44",
+    "semantic_hash": ""
+  },
+  "scripts/expanded_nga_prediction.py": {
+    "mtime": 1783229284.7366393,
+    "ast_hash": "f421c5941417c365917228c8f347a0ca",
+    "semantic_hash": ""
+  },
+  "scripts/fix_bayesian_ssm.py": {
+    "mtime": 1782490424.5615962,
+    "ast_hash": "47dd1d0960ca280c9c98232cfbbf8e78",
+    "semantic_hash": ""
+  },
+  "scripts/fix_collapse_experiment.py": {
+    "mtime": 1782490435.0346866,
+    "ast_hash": "ae091346736e1d64689814fbd3e52a41",
+    "semantic_hash": ""
+  },
+  "scripts/generate_music.py": {
+    "mtime": 1783228231.779224,
+    "ast_hash": "3249864b8e89288346b5657d05579185",
+    "semantic_hash": ""
+  },
+  "scripts/generic_ssm_bakeoff.py": {
+    "mtime": 1782490424.566596,
+    "ast_hash": "32be0cf6c2b196c69209562f918362ad",
+    "semantic_hash": ""
+  },
+  "scripts/gpu_experiment_runner.py": {
+    "mtime": 1782490424.552596,
+    "ast_hash": "123c8cbda20f9d68df5bb9c3c8160fbd",
+    "semantic_hash": ""
+  },
+  "scripts/granger_causal_test.py": {
+    "mtime": 1783228826.1110463,
+    "ast_hash": "a30d97c9019a343226f1f1f1b61866f6",
+    "semantic_hash": ""
+  },
+  "scripts/keyword_first_contact.py": {
+    "mtime": 1781679307.256765,
+    "ast_hash": "d83d00588c676692311ebd8b54df2964",
+    "semantic_hash": ""
+  },
+  "scripts/midas_aggregation.py": {
+    "mtime": 1782445249.6196604,
+    "ast_hash": "1189edc26fec5ed58c871f6bc203dd0c",
+    "semantic_hash": ""
+  },
+  "scripts/multi_channel_bakeoff.py": {
+    "mtime": 1782490424.562596,
+    "ast_hash": "faefe93c17379aedc87798eb93dc9eb0",
+    "semantic_hash": ""
+  },
+  "scripts/nonlinear_prediction.py": {
+    "mtime": 1783227885.151828,
+    "ast_hash": "ef323fa2a578f2840e8f373869ae32d1",
+    "semantic_hash": ""
+  },
+  "scripts/ralph1_experiments.py": {
+    "mtime": 1783224609.7442718,
+    "ast_hash": "c2f7742d9cb6037522053bc039c2957a",
+    "semantic_hash": ""
+  },
+  "scripts/real_data_direct_prediction.py": {
+    "mtime": 1783228710.7549162,
+    "ast_hash": "65c71a65ebcf9a1df6f4f490311bd8ef",
+    "semantic_hash": ""
+  },
+  "scripts/run_bayesian.py": {
+    "mtime": 1782490431.4286554,
+    "ast_hash": "e1d5d7c512f903fa1d0b46195f3732f0",
+    "semantic_hash": ""
+  },
+  "scripts/run_bayesian_b3.py": {
+    "mtime": 1782490431.4286554,
+    "ast_hash": "d00a84792a48071a260037d1df046a65",
+    "semantic_hash": ""
+  },
+  "scripts/run_bayesian_server.py": {
+    "mtime": 1782490431.4296556,
+    "ast_hash": "616806117393ca13324475506af5b56a",
+    "semantic_hash": ""
+  },
+  "scripts/run_e1_e7.py": {
+    "mtime": 1782491089.2229686,
+    "ast_hash": "04affb2c579cc85e1020a1f34032cf1f",
+    "semantic_hash": ""
+  },
+  "scripts/run_e1e7_server.py": {
+    "mtime": 1782491127.5346758,
+    "ast_hash": "c3e0199a1c34631ee76ff4e1a230e6de",
+    "semantic_hash": ""
+  },
+  "scripts/sbc_calibration.py": {
+    "mtime": 1782490424.5705962,
+    "ast_hash": "d5c72d2ad010404b4607f96078bb5c37",
+    "semantic_hash": ""
+  },
+  "scripts/sbc_nuts.py": {
+    "mtime": 1782490424.578596,
+    "ast_hash": "82240fbc23cbb1cbb5348286be9774f1",
+    "semantic_hash": ""
+  },
+  "scripts/seshat_pipeline.py": {
+    "mtime": 1782490424.572596,
+    "ast_hash": "3496c75ea86f34ea0240a4a9c9d1343a",
+    "semantic_hash": ""
+  },
+  "scripts/seshat_real_prediction.py": {
+    "mtime": 1783226884.8653443,
+    "ast_hash": "185afd657a815127bba30db4955c9499",
+    "semantic_hash": ""
+  },
+  "tests/__init__.py": {
+    "mtime": 1781533816.5944674,
+    "ast_hash": "205688292ae405c4a44259e914e2a962",
+    "semantic_hash": ""
+  },
+  "tests/test_cli/test_cli.py": {
+    "mtime": 1783259781.2043672,
+    "ast_hash": "2eb29d6a0fc4b13c612a00cd36e9cbce",
+    "semantic_hash": ""
+  },
+  "tests/test_data/test_schema.py": {
+    "mtime": 1781533816.5904675,
+    "ast_hash": "a009cbd039e52b43723ba08cf5dcd6c0",
+    "semantic_hash": ""
+  },
+  "tests/test_kg/test_kg.py": {
+    "mtime": 1781533816.5904675,
+    "ast_hash": "07de4282c5fd2701d0b0025b4e979a50",
+    "semantic_hash": ""
+  },
+  "tests/test_model/__init__.py": {
+    "mtime": 1782489557.4250717,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "tests/test_model/test_dynamics_properties.py": {
+    "mtime": 1783259819.9498959,
+    "ast_hash": "34a32375d5b9848008c5e59840d8dfec",
+    "semantic_hash": ""
+  },
+  "tests/test_model/test_repair_schedules.py": {
+    "mtime": 1782488563.4863307,
+    "ast_hash": "d483d1330d6748940cf6969297af1431",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "mtime": 1783258537.554887,
+    "ast_hash": "72f92672b6beced21aa783c00f2b0741",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/config.yml": {
+    "mtime": 1783258537.5564048,
+    "ast_hash": "d82a205dff40ff8af927370f9c0356ca",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "mtime": 1783258537.5554047,
+    "ast_hash": "cac3cef305397d0a823721722a813eb8",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/research_contribution.md": {
+    "mtime": 1783258537.5554047,
+    "ast_hash": "84370c77e1b879cf475657264c3a108e",
+    "semantic_hash": ""
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1783260240.4850757,
+    "ast_hash": "f07a909735c07a03e1258dbe9dca10df",
+    "semantic_hash": ""
+  },
+  ".pre-commit-config.yaml": {
+    "mtime": 1783260090.043706,
+    "ast_hash": "6c93116f16fee9dc7dae416f9c477758",
+    "semantic_hash": ""
+  },
+  "AGENT_ARCHITECTURE.md": {
+    "mtime": 1781528374.3645306,
+    "ast_hash": "86b1034e4caf16f3585b112f1033c435",
+    "semantic_hash": ""
+  },
+  "BLOG_POST.md": {
+    "mtime": 1783258558.9365973,
+    "ast_hash": "20ac7a3ddd0e1a5b4dd5de6dac5afe4f",
+    "semantic_hash": ""
+  },
+  "CONTRIBUTING.md": {
+    "mtime": 1783260157.7903173,
+    "ast_hash": "042915a22c7ef24039b628d9eef57864",
+    "semantic_hash": ""
+  },
+  "CRITIQUE.md": {
+    "mtime": 1781527236.7326734,
+    "ast_hash": "fd192a751cfaa728976c149d747e19a8",
+    "semantic_hash": ""
+  },
+  "PLAN.md": {
+    "mtime": 1781526960.1386132,
+    "ast_hash": "31afffa978e9fa08c025e8b2fe647cf8",
+    "semantic_hash": ""
+  },
+  "PLAN_REVISED.md": {
+    "mtime": 1782490246.6410573,
+    "ast_hash": "e2b4fe3f27d4b0cc7679d8229c0285fc",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1783259653.459624,
+    "ast_hash": "9e6de2e672038a95e2de9d9ce5f9c636",
+    "semantic_hash": ""
+  },
+  "ROADMAP.md": {
+    "mtime": 1784828618.0342648,
+    "ast_hash": "c00919b116c9025c73aa53771534e5a8",
+    "semantic_hash": ""
+  },
+  "configs/default.yaml": {
+    "mtime": 1783259653.459624,
+    "ast_hash": "b3a988302c5f72074e778ecc310b7017",
+    "semantic_hash": ""
+  },
+  "data/seshat/equinox_git/README.md": {
+    "mtime": 1782453985.8399954,
+    "ast_hash": "7ba7ddba8ecb14323019297a842fb2a2",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1783259653.454624,
+    "ast_hash": "9463bcdebc53365b9733f29593fd39e6",
+    "semantic_hash": ""
+  },
+  "macro/README.md": {
+    "mtime": 1782435241.2907126,
+    "ast_hash": "4694857251ed4c2f19db06daeb560121",
+    "semantic_hash": ""
+  },
+  "progress.md": {
+    "mtime": 1784828623.9133122,
+    "ast_hash": "5b56efdac85eed55039c91010c5b57ed",
+    "semantic_hash": ""
+  },
+  "specs/CHED_THEORY_MAPPING.md": {
+    "mtime": 1783259572.6506994,
+    "ast_hash": "84dc80c0da4d7735d6ae004e66abf4f8",
+    "semantic_hash": ""
+  },
+  "specs/DATA_ENGINEERING.md": {
+    "mtime": 1781531116.4010627,
+    "ast_hash": "15de0b5718b10eddb9b81c9370fec523",
+    "semantic_hash": ""
+  },
+  "specs/ENGINEERING_ARCHITECTURE.md": {
+    "mtime": 1781530400.6297076,
+    "ast_hash": "702d02e4274724c24307507675de687f",
+    "semantic_hash": ""
+  },
+  "specs/MACRO_MULTI_MODEL_PREDICTION.md": {
+    "mtime": 1784828597.3000975,
+    "ast_hash": "87e01b805ef9f8b3dfbb3f0958b7bb42",
+    "semantic_hash": ""
+  },
+  "specs/NLP_PIPELINE.md": {
+    "mtime": 1781530860.3846798,
+    "ast_hash": "c4aa20e2303ea8be707f496c78946292",
+    "semantic_hash": ""
+  },
+  "specs/NUMPYRO_MODEL.md": {
+    "mtime": 1781530985.597362,
+    "ast_hash": "5babf035e37fb0adfe51f65eb622f546",
+    "semantic_hash": ""
+  }
+}
