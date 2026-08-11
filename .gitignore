@@ -26,3 +26,4 @@ Thumbs.db
 # AI subagent artifacts
 .pi-subagents/
 sessions/
+graphify-out/cache/

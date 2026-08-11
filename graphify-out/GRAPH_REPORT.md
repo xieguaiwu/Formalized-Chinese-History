@@ -1,28 +1,28 @@
-# Graph Report - Formalized-Chinese-History  (2026-07-29)
+# Graph Report - Formalized-Chinese-History  (2026-08-11)
 
 ## Corpus Check
-- 79 files · ~128,703 words
+- 96 files · ~152,867 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1540 nodes · 2347 edges · 115 communities (110 shown, 5 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 102 edges (avg confidence: 0.59)
+- 1742 nodes · 2732 edges · 117 communities (111 shown, 6 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 117 edges (avg confidence: 0.57)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `41772042`
+- Built from commit: `6145fc22`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - ndarray
-- get_repair_schedule
+- generate_music.py
 - Engineering Architecture
 - SchopenhauerEngine
 - macro/main.py
 - main
 - cli
-- granger_causal_test.py
+- get_repair_schedule
 - ndarray
 - seshat_real_prediction.py
 - TemporalKnowledgeGraph
@@ -62,16 +62,16 @@
 - run_bayesian_b3.py
 - Docker
 - Macro Multi-Model Structural Ablation & Multi-Country Prediction
-- 2.2 New Theories to Add (6 total)
+- macro_dynamics.py
 - civilization_ssm_v2.py
 - GradientBoostingClassifier
 - Agent Collaboration Architecture
 - 3.1 Standard Patterns Catalog
 - bug_report.md
-- macro_ssm_v2.py
-- 3. Phase Breakdown
-- 已创建的文件 (2026-07-05)
 - run_bayesian_server.py
+- 3. Phase Breakdown
+- 2026-08-11: Macro 多模型扩展 — 理论编码 + 合成验证完成 (E1-E6)
+- compute_waic
 - 4.2 Key Handoff Interfaces
 - 3. 环境搭建 — Getting Started
 - 9. 贡献类别 — Contribution Categories
@@ -80,7 +80,7 @@
 - 5. ProbLog Rule Ontology
 - 3. Phase Breakdown
 - 7. Validation Strategy
-- 📊 Completed Milestones
+- run_macro_experiments.py
 - fix_bayesian_ssm.py
 - 贡献指南 — Contributing Guide
 - Formalized Chinese History (Revised)
@@ -91,8 +91,9 @@
 - 7. Validation Strategy
 - 13. References
 - 6. Modeling Approach
-- 🤝 How to Get Involved
-- 7. Implementation Roadmap
+- bma_predict
+- multinational.py
+- test_data_pipeline.py
 - 2. Agent Roster & Role Mapping
 - 5. Quality Gate Specifications
 - 9. Tool & Infrastructure Provisioning
@@ -101,8 +102,8 @@
 - 6. 拉取请求流程 — Pull Request Process
 - Macroeconomics Structural Ablation
 - 13. Appendix: Key References
-- 🗺️ Phase 0.5: Macro-Economics Theory Extension (Q3 2026–Q4 2026)
-- 6. Multi-Country Prediction System
+- allen_ssm.py
+- MultiCountryPanel
 - 10. Contingency & Escalation Protocols
 - 6. Dependency Graph & Parallelism Map
 - 13. 认可制度 — Recognition
@@ -118,13 +119,15 @@
 - 12. Ethics & Positionality
 - 5. Causal Structure Specification (formerly "ProbLog Rule Ontology")
 - run_e1e7_server.py
-- 4. Model Architecture
-- 5. Structural Ablation Experiment Design
+- CONTEXT_FOR_NEXT_AGENT.md
+- marx_ssm.py
 - 11. Team & Resource Requirements
 - 2. Research Questions
 - fch/__init__.py
 - nlp/__init__.py
 - fch
+- yang_ssm.py
+- generate_pasinetti_data
 
 ## God Nodes (most connected - your core abstractions)
 1. `sim_jin()` - 43 edges
@@ -139,29 +142,29 @@
 10. `TimeSeries` - 15 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `TestCorpusDocument` --uses--> `EntityMention`  [INFERRED]
+  tests/test_data/test_schema.py → fch/data/schema.py
+- `TestDynastyModelInput` --uses--> `EntityMention`  [INFERRED]
+  tests/test_data/test_schema.py → fch/data/schema.py
+- `TestTheoryEventTypes` --uses--> `EntityMention`  [INFERRED]
+  tests/test_data/test_schema.py → fch/data/schema.py
+- `TestTimeSeries` --uses--> `EntityMention`  [INFERRED]
+  tests/test_data/test_schema.py → fch/data/schema.py
 - `TestCorpusDocument` --uses--> `EventMention`  [INFERRED]
-  tests/test_data/test_schema.py → fch/data/schema.py
-- `TestDynastyModelInput` --uses--> `EventMention`  [INFERRED]
-  tests/test_data/test_schema.py → fch/data/schema.py
-- `TestTheoryEventTypes` --uses--> `EventMention`  [INFERRED]
-  tests/test_data/test_schema.py → fch/data/schema.py
-- `TestTimeSeries` --uses--> `EventMention`  [INFERRED]
-  tests/test_data/test_schema.py → fch/data/schema.py
-- `TestCorpusDocument` --uses--> `RelationMention`  [INFERRED]
   tests/test_data/test_schema.py → fch/data/schema.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (115 total, 5 thin omitted)
+## Communities (117 total, 6 thin omitted)
 
 ### Community 0 - "ndarray"
 Cohesion: 0.06
 Nodes (44): _binary_c_index(), brier_score(), build_real_feature_matrix_direct(), concordance_index(), define_collapse_labels(), define_survival_labels(), extract_civilization_time_series(), extract_real_features_direct() (+36 more)
 
-### Community 1 - "get_repair_schedule"
-Cohesion: 0.06
-Nodes (34): get_repair_schedule(), ndarray, Multi-event repair schedule module for civilization SSM models. Replaces the…, Return a binary array of length T indicating repair/crisis time points. For…, build_scale(), chromatic_neighbors(), CivIdentity, find_soundfont() (+26 more)
+### Community 1 - "generate_music.py"
+Cohesion: 0.11
+Nodes (20): build_scale(), chromatic_neighbors(), CivIdentity, find_soundfont(), generate_midi_v2(), main(), midi_to_wav(), PitchVocabulary (+12 more)
 
 ### Community 2 - "Engineering Architecture"
 Cohesion: 0.04
@@ -183,9 +186,9 @@ Nodes (32): _auto_detect_root(), _build_raw_counts_output(), _find_data_dir(), K
 Cohesion: 0.12
 Nodes (15): CliRunner, cli(), FCH — Formalized Chinese History: Corpus-Driven Detection of Ultrastructural…, fixture, Tests for the CLI — focused on the new NLP subcommand group., Validate dynasty resolution + dry-run flag; no API call needed., runner(), TestExistingCommands (+7 more)
 
-### Community 7 - "granger_causal_test.py"
-Cohesion: 0.11
-Nodes (33): aggregate_per_civilization(), aggregate_theory_results(), _build_lagged_design_matrix(), _compute_gov_correction(), extract_civilization_variable_series(), _f_distribution_pvalue(), granger_causality(), load_seshat_data() (+25 more)
+### Community 7 - "get_repair_schedule"
+Cohesion: 0.06
+Nodes (47): get_repair_schedule(), ndarray, Multi-event repair schedule module for civilization SSM models. Replaces the…, Return a binary array of length T indicating repair/crisis time points. For…, aggregate_per_civilization(), aggregate_theory_results(), _build_lagged_design_matrix(), _compute_gov_correction() (+39 more)
 
 ### Community 8 - "ndarray"
 Cohesion: 0.10
@@ -197,7 +200,7 @@ Nodes (29): _binary_c_index(), brier_score(), build_real_feature_matrix(), conco
 
 ### Community 10 - "TemporalKnowledgeGraph"
 Cohesion: 0.11
-Nodes (14): EventMention, Core data schemas — all domain types with exact field specifications., Relation between two entities., Historical event extracted by event detection pipeline., RelationMention, Knowledge graph builder — temporal event graph from NLP extractions., Time-indexed knowledge graph of historical entities, events, and relations.…, Total number of all events in a time window. (+6 more)
+Nodes (14): EntityMention, EventMention, Core data schemas — all domain types with exact field specifications., Named entity extracted by NER pipeline., Historical event extracted by event detection pipeline., Knowledge graph builder — temporal event graph from NLP extractions., Time-indexed knowledge graph of historical entities, events, and relations.…, Total number of all events in a time window. (+6 more)
 
 ### Community 11 - "CHED 72 Event Types → Jin Guantao Theory Variable Mapping"
 Cohesion: 0.06
@@ -245,7 +248,7 @@ Nodes (14): brier_score(), concordance_index(), DecisionStump, extract_features(
 
 ### Community 22 - "CorpusDocument"
 Cohesion: 0.17
-Nodes (15): Data module — fetch, store, and export corpus and extracted data., CorpusDocument, DynastyModelInput, EntityMention, EventArgument, Complete data for one dynasty, ready for NumPyro., One chapter/section from the 24 Histories, segmented by reign period., Named entity extracted by NER pipeline. (+7 more)
+Nodes (15): Data module — fetch, store, and export corpus and extracted data., CorpusDocument, DynastyModelInput, EventArgument, Relation between two entities., Complete data for one dynasty, ready for NumPyro., One chapter/section from the 24 Histories, segmented by reign period., Participant/argument in an event. (+7 more)
 
 ### Community 23 - "CRITIQUE: Formalized Chinese History — Project Plan Review"
 Cohesion: 0.09
@@ -316,8 +319,8 @@ Cohesion: 0.21
 Nodes (8): Config, _deep_merge(), Any, Path, Recursively merge override into base dict., Singleton configuration object loaded from YAML., Apply environment variable overrides (FCH_* vars)., Get a nested config value, e.g. config.get('nlp', 'model_name').
 
 ### Community 40 - "Formalized Chinese History — Roadmap"
-Cohesion: 0.17
-Nodes (12): 📐 Architecture Overview, 🏆 Current Status (July 2026), Formalized Chinese History — Roadmap, 🧬 Key Dependencies, 🗺️ Phase 0: Foundation for Collaboration (July 2026), 🗺️ Phase 1: NLP Pipeline (Q3 2026), 🗺️ Phase 2: Theory Operationalization & Annotation (Q3–Q4 2026), 🗺️ Phase 3: Temporal Knowledge Graph (Q4 2026) (+4 more)
+Cohesion: 0.05
+Nodes (32): 📐 Architecture Overview, 📊 Completed Milestones, 🏆 Current Status (July 2026), Data Pipeline, Experiments, 📐 For Bayesian Statisticians, 🏯 For Classical Chinese Readers, 📝 For Everyone (+24 more)
 
 ### Community 41 - "civilization_ssm_full.py"
 Cohesion: 0.27
@@ -332,20 +335,20 @@ Cohesion: 0.18
 Nodes (11): 7.1 Session Definition, 7.2 Session Inventory, 7.3 Session Directory Structure, 7. Session Structure, Phase 0 Sessions (6 sessions), Phase 1 Sessions (4 sessions), Phase 2 Sessions (6 sessions), Phase 3 Sessions (4 sessions) (+3 more)
 
 ### Community 44 - "run_bayesian_b3.py"
-Cohesion: 0.25
-Nodes (9): Full macro model with selectable edges. Latent states: z_t: technology (AR(1))…, build_obs(), get_repair_schedule(), load(), main(), make_model(), Bayesian SSM v3 — NumPyro NUTS with multi-event repair schedules (B3 fix).…, Create model with T and repair_schedule as static args for JIT. Args: T: Number… (+1 more)
+Cohesion: 0.33
+Nodes (8): build_obs(), get_repair_schedule(), load(), main(), make_model(), Bayesian SSM v3 — NumPyro NUTS with multi-event repair schedules (B3 fix).…, Create model with T and repair_schedule as static args for JIT. Args: T: Number…, Return binary array (T,) with 1.0 at repair/crisis time points.
 
 ### Community 45 - "Docker"
 Cohesion: 0.18
 Nodes (10): Docker, Environment Variables, Formalized Chinese History, Latest Results, New Theories Integrated, Next: Loop 2, Persistence, Prerequisites (+2 more)
 
 ### Community 46 - "Macro Multi-Model Structural Ablation & Multi-Country Prediction"
-Cohesion: 0.18
-Nodes (11): 10. Expected Contributions, 1. Purpose, 3.1 Existing Data (already integrated), 3.2 Data to Acquire, 3.3 Data Pipeline Architecture, 3. Data Inventory, 8. Alignment with Existing FCH Architecture, 9. Risk Assessment (+3 more)
+Cohesion: 0.05
+Nodes (41): 10. Expected Contributions, 1. Purpose, 2.1 Existing (4 theories, operational in `macro/models/dsge_ssm.py`), 2.2 New Theories to Add (6 total), 2.3 Theory Comparison Matrix, 2.4 Contradictory Predictions — Where Theories Collide, 2. Theories to Formalize, 3.1 Existing Data (already integrated) (+33 more)
 
-### Community 47 - "2.2 New Theories to Add (6 total)"
-Cohesion: 0.18
-Nodes (11): 2.1 Existing (4 theories, operational in `macro/models/dsge_ssm.py`), 2.2 New Theories to Add (6 total), 2.3 Theory Comparison Matrix, 2.4 Contradictory Predictions — Where Theories Collide, 2. Theories to Formalize, Theory 4: Allen Modified Solow (Engels' Pause Model), Theory 5: Kaldor Growth Model, Theory 6: Pasinetti Theorem (Cambridge Equation) (+3 more)
+### Community 47 - "macro_dynamics.py"
+Cohesion: 0.11
+Nodes (32): _pos(), ndarray, Macroeconomic growth-distribution theory dynamics. Structurally distinct…, Kaldor's growth-distribution model (investment determines profit share). Latent…, Pasinetti long-run equilibrium: the profit rate equals g / s_K. Latent space:…, Sraffian classical production — wage-profit frontier (reduced form). Latent…, Floor at a small positive epsilon (numerical stability for logs/ratios)., Yang Xiaokai's inframarginal economics — regime-switching specialization.… (+24 more)
 
 ### Community 48 - "civilization_ssm_v2.py"
 Cohesion: 0.31
@@ -367,21 +370,21 @@ Nodes (9): 3.1 Standard Patterns Catalog, 3.2 Phase-Specific Pattern Assignments
 Cohesion: 0.22
 Nodes (8): 复现步骤 — To Reproduce, 实际行为 — Actual Behavior, 截图 / 日志 — Screenshots / Logs, 描述 Bug — Describe the Bug, 检查清单 — Checklist, 环境 — Environment, 预期行为 — Expected Behavior, 额外上下文 — Additional Context
 
-### Community 53 - "macro_ssm_v2.py"
-Cohesion: 0.22
-Nodes (7): compute_waic_proxy(), MacroModel, Macro SSM v2 — Proper structural ablation models. Theory edges tested: A:…, Run MCMC with timeout., Simple model comparison metric from samples., Factory for macro theory models with selectable edges., run_mcmc()
+### Community 53 - "run_bayesian_server.py"
+Cohesion: 0.12
+Nodes (16): compute_waic_proxy(), MacroModel, Macro SSM v2 — Proper structural ablation models. Theory edges tested: A:…, Run MCMC with timeout., Simple model comparison metric from samples., Factory for macro theory models with selectable edges., Full macro model with selectable edges. Latent states: z_t: technology (AR(1))…, run_mcmc() (+8 more)
 
 ### Community 54 - "3. Phase Breakdown"
 Cohesion: 0.22
 Nodes (9): 3. Phase Breakdown, Phase 0: Literature Review & Feasibility Consolidation (Month 1–2), Phase 1: Theory Operationalization & Annotation (Month 3–5), Phase 2: NLP Extraction Pipeline (Month 4–7, overlaps Phase 1), Phase 3: Temporal Event Knowledge Graph (Month 6–8), Phase 4: ProbLog Rule Ontology (Month 7–10), Phase 5: Generative Time-Series Model (Month 9–13), Phase 6: Validation & Robustness (Month 12–15) (+1 more)
 
-### Community 55 - "已创建的文件 (2026-07-05)"
-Cohesion: 0.22
-Nodes (8): 2026-07-24: Macro Multi-Model Extension Spec, GitHub 基础设施, Good First Issues, Progress, Status, 已创建的文件 (2026-07-05), 待办, 核心文档
+### Community 55 - "2026-08-11: Macro 多模型扩展 — 理论编码 + 合成验证完成 (E1-E6)"
+Cohesion: 0.14
+Nodes (13): 2026-07-24: Macro Multi-Model Extension Spec, 2026-08-11: Macro 多模型扩展 — 理论编码 + 合成验证完成 (E1-E6), GitHub 基础设施, Good First Issues, Progress, Status, 下一步（真实数据阶段）, 关键结果（在 gpu36 远程执行，656s） (+5 more)
 
-### Community 56 - "run_bayesian_server.py"
-Cohesion: 0.33
-Nodes (8): build_obs(), get_repair_schedule(), load(), main(), make_model(), Bayesian SSM v3 — NumPyro NUTS with multi-event repair schedules (B3 fix).…, Create model with T and repair_schedule as static args for JIT. Args: T: Number…, Return binary array (T,) with 1.0 at repair/crisis time points.
+### Community 56 - "compute_waic"
+Cohesion: 0.12
+Nodes (22): compute_waic(), posterior_summary(), Shared MCMC / WAIC infrastructure for macro theory SSMs. Centralises the…, Run NUTS MCMC with SIGALRM timeout protection. Args: model_fn: NumPyro model.…, Proper WAIC via per-point log-likelihood (Gelman et al. 2014). WAIC = -2 *…, Compact posterior summary for a list of parameter names. Returns dict: {param:…, run_mcmc(), generate_kaldor_data() (+14 more)
 
 ### Community 57 - "4.2 Key Handoff Interfaces"
 Cohesion: 0.25
@@ -415,9 +418,9 @@ Nodes (8): 3. Phase Breakdown, Phase 0: Foundations & Feasibility (Month 1–3),
 Cohesion: 0.25
 Nodes (8): 7.1 Simulation-Based Calibration (NEW — Pre-Data Gate), 7.2 Graduated Complexity Ladder (NEW — Addressing B1, W5), 7.3 Calibration-Based Leave-One-Dynasty-Out (REVISED — Addressing B3), 7.4 Structural Ablation (NEW — Addressing B1, the Core Test), 7.5 Adversarial Tests, 7.6 Selection Bias Model, 7.7 External Corroboration, 7. Validation Strategy
 
-### Community 65 - "📊 Completed Milestones"
-Cohesion: 0.25
-Nodes (8): 📊 Completed Milestones, ✅ Granger Causality Analysis (192 tests), ✅ Infrastructure, ✅ Macro-Economics Module, ✅ Music Generation, ✅ NGA-Level Collapse Prediction (Breakthrough), ✅ Prediction Evolution Across Loops, ✅ Theory Formalization
+### Community 65 - "run_macro_experiments.py"
+Cohesion: 0.16
+Nodes (21): disagreement_signal(), ndarray, Theory-disagreement early-warning detector (spec §6.3). When models disagree by…, Compute the theory-disagreement signal at each time point. Args: predictions:…, Run the Allen vs Standard-Solow ablation (spec E1). Fits 4 variants on…, run_e1_ablation(), Fit the Kaldor SSM on synthetic data and check parameter recovery., run_recovery_test() (+13 more)
 
 ### Community 66 - "fix_bayesian_ssm.py"
 Cohesion: 0.43
@@ -459,13 +462,17 @@ Nodes (6): 13. References, Chinese Digital Humanities Resources (NEW in v2), Com
 Cohesion: 0.33
 Nodes (6): 6.1 Why a Single Bayesian Model Instead of ProbLog + NumPyro?, 6.2 State-Space Model Formulation, 6.3 Hierarchical Structure, 6.4 Inference Strategy, 6.5 Intervention Simulations (formerly "Counterfactual Reasoning"), 6. Modeling Approach
 
-### Community 76 - "🤝 How to Get Involved"
-Cohesion: 0.33
-Nodes (6): 📐 For Bayesian Statisticians, 🏯 For Classical Chinese Readers, 📝 For Everyone, 🕸️ For Knowledge Graph Engineers, 🧪 For NLP Researchers, 🤝 How to Get Involved
+### Community 76 - "bma_predict"
+Cohesion: 0.15
+Nodes (15): bma_predict(), bma_uncertainty(), bma_weights(), ndarray, Bayesian Model Averaging over macro theory SSMs. w_i ∝ exp(-WAIC_i / 2) *…, Compute BMA weights from WAIC scores. Args: waics: {model_name: waic} (lower is…, Weighted average forecast. Args: predictions: {model_name: (T,) or (T, H)…, Decompose forecast uncertainty. Returns (within_model_var, between_model_var):… (+7 more)
 
-### Community 77 - "7. Implementation Roadmap"
-Cohesion: 0.33
-Nodes (6): 7. Implementation Roadmap, Phase 1: Theory Encoding + UK Validation (2–3 weeks), Phase 2: Multi-Country Data Pipeline (1–2 weeks), Phase 3: Full Theory Suite + Cross-Country Ablation (2–3 weeks), Phase 4: Prediction Ensemble (2–3 weeks), Phase 5: Documentation & Paper (1–2 weeks)
+### Community 77 - "multinational.py"
+Cohesion: 0.20
+Nodes (17): _download(), kof_to_panel(), load_kof(), load_maddison(), load_pwt(), maddison_to_panel(), pwt_to_panel(), DataFrame (+9 more)
+
+### Community 78 - "test_data_pipeline.py"
+Cohesion: 0.18
+Nodes (11): generate_allen_uk_observations(), load_allen_uk(), _period_growth(), DataFrame, Path, Allen (2009) UK 1760-1913 data — digitised from the paper. Allen, R.C. (2009).…, Add observation noise to the reconstructed series (SSM-ready). Returns…, Return the growth rate active at `year` from a period table. Periods are… (+3 more)
 
 ### Community 79 - "2. Agent Roster & Role Mapping"
 Cohesion: 0.40
@@ -499,13 +506,13 @@ Nodes (4): Data, Macroeconomics Structural Ablation, Method, Theories
 Cohesion: 0.40
 Nodes (5): 13. Appendix: Key References, Computational History, NLP for Classical Chinese, Probabilistic Logic & Programming, Theory
 
-### Community 87 - "🗺️ Phase 0.5: Macro-Economics Theory Extension (Q3 2026–Q4 2026)"
-Cohesion: 0.40
-Nodes (5): Data Pipeline, Experiments, New Theories to Formalize (6 additions), 🗺️ Phase 0.5: Macro-Economics Theory Extension (Q3 2026–Q4 2026), Prediction System
+### Community 87 - "allen_ssm.py"
+Cohesion: 0.14
+Nodes (15): _allen_transition(), compute_waic(), generate_allen_data(), model_allen(), Allen (2009) modified Solow SSM — Translog production + Kalecki savings.…, Run the full Allen trajectory with jax.lax.scan. Returns (Y, phi_K, phi_L, w,…, Translog coefficients from sigma_KL (ratio form, as in sim_allen)., Allen modified Solow SSM. Args: obs_y: log output (T,) obs_phi_k: capital share… (+7 more)
 
-### Community 88 - "6. Multi-Country Prediction System"
-Cohesion: 0.40
-Nodes (5): 6.1 Architecture, 6.2 Dynamic Model Weighting, 6.3 When Models Disagree — The Value of Theory Diversity, 6.4 Evaluation Metrics, 6. Multi-Country Prediction System
+### Community 88 - "MultiCountryPanel"
+Cohesion: 0.17
+Nodes (7): make_synthetic_panel(), MultiCountryPanel, Generate a synthetic multi-country panel with Allen-like dynamics. Each country…, Unified multi-country macro panel (spec §3.3)., Map theory name to required panel variables (spec §3.3)., Basic quality report: countries, years, completeness., TestMultiNational
 
 ### Community 89 - "10. Contingency & Escalation Protocols"
 Cohesion: 0.50
@@ -559,13 +566,13 @@ Nodes (4): 12. Ethics & Positionality, Data Ethics, Historian Collaboration, Int
 Cohesion: 0.50
 Nodes (4): 5. Causal Structure Specification (formerly "ProbLog Rule Ontology"), Prior Specification for Continuous Parameters, Sensitivity Analysis, Theory Propositions as Causal Edges
 
-### Community 104 - "4. Model Architecture"
-Cohesion: 0.50
-Nodes (4): 4.1 SSM Encoding Principles, 4.2 Example: Allen Model SSM, 4.3 Hierarchical Multi-Country Extension, 4. Model Architecture
+### Community 104 - "CONTEXT_FOR_NEXT_AGENT.md"
+Cohesion: 0.22
+Nodes (7): 关键教训（本次）, 最后一次完成的工作（2026-08-11）, 最后更新时间, 知识图谱, 远程资源, 遗留问题 / 待办, 项目当前状态
 
-### Community 105 - "5. Structural Ablation Experiment Design"
-Cohesion: 0.50
-Nodes (4): 5.1 Core Methodology (inherited from FCH core), 5.2 Experiment Matrix, 5.3 Edge Ablation for the Allen Model (detailed example), 5. Structural Ablation Experiment Design
+### Community 105 - "marx_ssm.py"
+Cohesion: 0.32
+Nodes (7): generate_marx_data(), model_marx(), Marx falling-rate-of-profit SSM with endogenous crisis regime. Key structural…, Synthetic observations from the falling-rate-of-profit dynamics., Marxian SSM: c/v drift -> falling r, with soft crisis reset. Args: obs_r:…, Fit the Marxian SSM; check gamma_tech > 0 and near true value., run_recovery_test()
 
 ### Community 106 - "11. Team & Resource Requirements"
 Cohesion: 0.67
@@ -575,25 +582,29 @@ Nodes (3): 11. Team & Resource Requirements, Compute, Core Team
 Cohesion: 0.67
 Nodes (3): 2. Research Questions, Dynasty Inclusion Criteria, Operationalization Note
 
+### Community 115 - "yang_ssm.py"
+Cohesion: 0.29
+Nodes (7): generate_yang_data(), model_yang(), Yang Xiaokai inframarginal specialization SSM (Markov-switching). Key…, Synthetic observations from the specialization dynamics., Continuous relaxation of the discrete regime indicators., Yang inframarginal SSM with soft regime switching. Args: obs_tau: transaction…, _soft_regime()
+
 ## Knowledge Gaps
-- **418 isolated node(s):** `fch`, `描述 Bug — Describe the Bug`, `复现步骤 — To Reproduce`, `预期行为 — Expected Behavior`, `实际行为 — Actual Behavior` (+413 more)
+- **430 isolated node(s):** `fch`, `描述 Bug — Describe the Bug`, `复现步骤 — To Reproduce`, `预期行为 — Expected Behavior`, `实际行为 — Actual Behavior` (+425 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `get_repair_schedule()` connect `get_repair_schedule` to `ndarray`, `SchopenhauerEngine`, `granger_causal_test.py`, `seshat_real_prediction.py`, `ralph1_experiments.py`, `nonlinear_prediction.py`, `expanded_nga_prediction.py`, `sim_jin`?**
-  _High betweenness centrality (0.072) - this node is a cross-community bridge._
-- **Why does `sim_jin()` connect `sim_jin` to `generic_ssm_bakeoff.py`, `get_repair_schedule`, `fix_bayesian_ssm.py`, `gpu_experiment_runner.py`, `sbc_calibration.py`, `civilization_ssm_full.py`, `seshat_pipeline.py`, `run_bayesian_b3.py`, `civilization_ssm_v2.py`, `test_dynamics_properties.py`, `ralph1_experiments.py`, `run_bayesian_server.py`, `multi_channel_bakeoff.py`, `sbc_nuts.py`?**
-  _High betweenness centrality (0.030) - this node is a cross-community bridge._
-- **Why does `compute_brittleness()` connect `sim_jin` to `generic_ssm_bakeoff.py`, `get_repair_schedule`, `fix_bayesian_ssm.py`, `gpu_experiment_runner.py`, `sbc_calibration.py`, `civilization_ssm_full.py`, `seshat_pipeline.py`, `run_bayesian_b3.py`, `civilization_ssm_v2.py`, `test_dynamics_properties.py`, `ralph1_experiments.py`, `run_bayesian_server.py`, `multi_channel_bakeoff.py`, `sbc_nuts.py`?**
-  _High betweenness centrality (0.015) - this node is a cross-community bridge._
+- **Why does `get_repair_schedule()` connect `get_repair_schedule` to `ndarray`, `generate_music.py`, `SchopenhauerEngine`, `seshat_real_prediction.py`, `ralph1_experiments.py`, `nonlinear_prediction.py`, `expanded_nga_prediction.py`, `sim_jin`?**
+  _High betweenness centrality (0.050) - this node is a cross-community bridge._
+- **Why does `sim_jin()` connect `sim_jin` to `generic_ssm_bakeoff.py`, `fix_bayesian_ssm.py`, `gpu_experiment_runner.py`, `sbc_calibration.py`, `get_repair_schedule`, `civilization_ssm_full.py`, `seshat_pipeline.py`, `run_bayesian_b3.py`, `civilization_ssm_v2.py`, `test_dynamics_properties.py`, `ralph1_experiments.py`, `run_bayesian_server.py`, `multi_channel_bakeoff.py`, `sbc_nuts.py`?**
+  _High betweenness centrality (0.023) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `TemporalKnowledgeGraph` (e.g. with `EntityMention` and `EventMention`) actually correct?**
   _`TemporalKnowledgeGraph` has 3 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 19 inferred relationships involving `cli()` (e.g. with `.test_demo_offline()` and `.test_fetch_help()`) actually correct?**
   _`cli()` has 19 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `fch`, `描述 Bug — Describe the Bug`, `复现步骤 — To Reproduce` to the rest of the system?**
-  _418 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _430 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `ndarray` be split into smaller, more focused modules?**
   _Cohesion score 0.05827505827505827 - nodes in this community are weakly interconnected._
+- **Should `generate_music.py` be split into smaller, more focused modules?**
+  _Cohesion score 0.11384615384615385 - nodes in this community are weakly interconnected._

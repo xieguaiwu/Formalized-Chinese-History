@@ -92,36 +92,62 @@ DSGE/SSM experiments for integrating macroeconomic dynamics with historical coll
 
 > 📋 **Full specification:** [`specs/MACRO_MULTI_MODEL_PREDICTION.md`](specs/MACRO_MULTI_MODEL_PREDICTION.md)
 
-### New Theories to Formalize (6 additions)
-| # | Theory | Core Mechanism | Key Test |
-|---|--------|---------------|----------|
-| 4 | **Allen Modified Solow** | Class savings × low σ_KL | Translog posterior excludes σ=1 |
-| 5 | **Kaldor Growth** | Investment → Profit share (reverse of MPK) | Granger I/Y → P/Y |
-| 6 | **Pasinetti Theorem** | r = g/s_K (no production function needed) | WAIC vs. MPK models |
-| 7 | **Sraffian Classical** | Wage-profit frontier (no aggregate capital) | Nested test: MPK edge unnecessary? |
-| 8 | **Yang Xiaokai** | Transaction efficiency → Specialization (regime-switch) | Bimodality in low-τ countries |
-| 9 | **Marx FROP** | c/v ↑ → r ↓ (endogenous crisis regime) | Posterior of γ_tech > 0? |
+### ✅ 已完成 (2026-08-11): 理论编码 + 合成验证 (E1-E6)
+
+| 组件 | 状态 | 说明 |
+|------|------|------|
+| `fch/model/macro_dynamics.py` | ✅ | 6 理论确定性动力学 (sim_allen/kaldor/pasinetti/sraffa/yang/marx) |
+| `macro/models/allen_ssm.py` | ✅ | Allen 消融模型 4a-4d (Translog + Kalecki 储蓄) |
+| `macro/models/kaldor_ssm.py` | ✅ | 投资→分配（反向因果）| 恢复测试 PASS |
+| `macro/models/pasinetti_ssm.py` | ✅ | r = g/s_K（无生产函数）| 恢复测试 PASS |
+| `macro/models/sraffa_ssm.py` | ✅ | 工资-利润前沿（无 MPK）| 恢复测试 PASS |
+| `macro/models/yang_ssm.py` | ✅ | 马尔可夫切换专业化 | τ₁/τ₂ 双阈值恢复 PASS |
+| `macro/models/marx_ssm.py` | ✅ | 利润率下降 + 危机重置 | γ_tech 后验 >0 PASS |
+| `macro/data/allen_uk.py` | ✅ | 论文锚点重建 1760-1913（Engels' pause 复现） |
+| `macro/data/multinational.py` | ✅ | PWT/KOF/Maddison 面板 + 合成回退 |
+| `macro/ensemble/` | ✅ | BMA + 滚动回测 + 分歧检测 |
+| `macro/run_macro_experiments.py` | ✅ | E1-E6 运行器 |
+| `tests/test_macro/` | ✅ | 23 个新测试（总计 75） |
+
+**关键结果**（合成数据验证，`macro/results/macro_e1_e6.json`）：
+- **E1**：Allen vs Solow ΔWAIC = −431 ≪ −5 达标；σ_KL 95% CI [0.06, 0.18] 排除 1 → Translog 边是核心机制
+- **E5**：γ_tech 后验 [0.0139, 0.0164] 严格为正 → Marx FROP 机制支持
+- **E4**：Yang 阈值 τ₁/τ₂ 恢复 PASS
+- **E2/E3/E6** 跨模型排名受同源合成数据影响，需 Phase 2 真实面板再判定
+- **UK 锚点重建**：w 1770-1840 仅 +23%（Engels' pause）vs 1840-1913 +179%；φ_K 0.10→0.32 (1860) → 0.27
+
+### 新 Theories to Formalize (6 additions)
+
+| # | Theory | Core Mechanism | Key Test | 状态 |
+|---|--------|---------------|----------|------|
+| 4 | **Allen Modified Solow** | Class savings × low σ_KL | Translog posterior excludes σ=1 | ✅ 已编码 |
+| 5 | **Kaldor Growth** | Investment → Profit share (reverse of MPK) | Granger I/Y → P/Y | ✅ 已编码 |
+| 6 | **Pasinetti Theorem** | r = g/s_K (no production function needed) | WAIC vs. MPK models | ✅ 已编码 |
+| 7 | **Sraffian Classical** | Wage-profit frontier (no aggregate capital) | Nested test: MPK edge unnecessary? | ✅ 已编码（简化） |
+| 8 | **Yang Xiaokai** | Transaction efficiency → Specialization (regime-switch) | Bimodality in low-τ countries | ✅ 已编码 |
+| 9 | **Marx FROP** | c/v ↑ → r ↓ (endogenous crisis regime) | Posterior of γ_tech > 0? | ✅ 已编码 |
 
 ### Data Pipeline
-- [ ] **Penn World Table 10.01** — 183 countries, K/Y, φ_K, Y/L, g
-- [ ] **World Inequality Database** — 80 countries, functional income distribution
-- [ ] **Maddison Project DB** — 169 countries, long-run GDP pc
-- [ ] **KOF Globalization Index** — 203 countries, τ proxy for Yang model
-- [ ] **Allen UK 1760–1913** — digitize from paper appendix
+- [x] **Allen UK 1760-1913** — 论文 Table 1-2 锚点重建（`macro/data/allen_uk.py`）
+- [ ] **Penn World Table 10.01** — 下载器已实现，待真实数据验证（服务器/本地均可）
+- [ ] **World Inequality Database** — 待接入
+- [ ] **Maddison Project DB** — 下载器已实现，待验证
+- [ ] **KOF Globalization Index** — 下载器已实现，待验证
 
 ### Experiments
-- [ ] **E1: UK Historical** — Reproduce Allen (2009) with MCMC (not calibration)
-- [ ] **E2: Cross-Country Distribution** — Allen vs. Kaldor vs. Pasinetti WAIC ranking
-- [ ] **E3: Profit Rate Determination** — MPK vs. Sraffian nested test
-- [ ] **E4: Specialization Thresholds** — Yang regime-switching vs. Solow smooth
-- [ ] **E5: Falling Rate of Profit** — Marx γ_tech posterior
-- [ ] **E6: All-Theory Bakeoff** — 10 theories on 50+ countries
+- [x] **E1: UK Historical** — 合成验证通过（真实 UK 锚点数据已就绪，待 MCMC 拟合）
+- [x] **E2: Cross-Country Distribution** — 合成预跑（真实面板待替换）
+- [x] **E3: Profit Rate Determination** — 合成预跑
+- [x] **E4: Specialization Thresholds** — τ₁/τ₂ 恢复 PASS
+- [x] **E5: Falling Rate of Profit** — γ_tech > 0 PASS
+- [x] **E6: All-Theory Bakeoff** — 合成排名 + BMA + 分歧检测可用
 
 ### Prediction System
-- [ ] **BMA ensemble** with dynamic WAIC-based weights
-- [ ] **Rolling-window validation** (10-year backtest, 2014–2023)
-- [ ] **Theory-disagreement early-warning** signals
-- [ ] **Per-country 1Y/3Y/5Y forecasts** (GDP growth, φ_K, crisis probability)
+- [x] **BMA ensemble** with dynamic WAIC-based weights (`macro/ensemble/bma.py`)
+- [x] **Rolling-window validation** framework (`macro/ensemble/rolling_eval.py`)
+- [x] **Theory-disagreement early-warning** signals (`macro/ensemble/disagreement.py`)
+- [ ] **10-year backtest (2014–2023)** on real panel
+- [ ] **Per-country 1Y/3Y/5Y forecasts**
 
 ---
 

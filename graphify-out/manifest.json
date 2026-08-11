@@ -360,8 +360,8 @@
     "semantic_hash": ""
   },
   "ROADMAP.md": {
-    "mtime": 1784828618.0342648,
-    "ast_hash": "c00919b116c9025c73aa53771534e5a8",
+    "mtime": 1786439008.138394,
+    "ast_hash": "de80a8f06441e9db66d7172e6fff076c",
     "semantic_hash": ""
   },
   "configs/default.yaml": {
@@ -385,8 +385,8 @@
     "semantic_hash": ""
   },
   "progress.md": {
-    "mtime": 1784828623.9133122,
-    "ast_hash": "5b56efdac85eed55039c91010c5b57ed",
+    "mtime": 1786439014.304451,
+    "ast_hash": "84a3bcc1ad58aafc8de9e13234655f8e",
     "semantic_hash": ""
   },
   "specs/CHED_THEORY_MAPPING.md": {
@@ -417,6 +417,101 @@
   "specs/NUMPYRO_MODEL.md": {
     "mtime": 1781530985.597362,
     "ast_hash": "5babf035e37fb0adfe51f65eb622f546",
+    "semantic_hash": ""
+  },
+  "fch/model/macro_dynamics.py": {
+    "mtime": 1786438945.794818,
+    "ast_hash": "3da8b6d517634f8fa2b9ef2a3b27cc2d",
+    "semantic_hash": ""
+  },
+  "macro/data/allen_uk.py": {
+    "mtime": 1786438954.1207013,
+    "ast_hash": "2e8c28b10b3d28117d721b3f22a5371d",
+    "semantic_hash": ""
+  },
+  "macro/data/multinational.py": {
+    "mtime": 1786438927.5546494,
+    "ast_hash": "15e52c95c92dcb09ae88f755bdd8448d",
+    "semantic_hash": ""
+  },
+  "macro/ensemble/bma.py": {
+    "mtime": 1786436770.9041557,
+    "ast_hash": "fd8dd672de4b2f88d0db94e0fc0ebe92",
+    "semantic_hash": ""
+  },
+  "macro/ensemble/disagreement.py": {
+    "mtime": 1786436782.9822633,
+    "ast_hash": "a6f8b68df604789a37a951cc9c4d6b95",
+    "semantic_hash": ""
+  },
+  "macro/ensemble/rolling_eval.py": {
+    "mtime": 1786438954.1209633,
+    "ast_hash": "b962428efb0bbf1a678d87d807048540",
+    "semantic_hash": ""
+  },
+  "macro/models/allen_ssm.py": {
+    "mtime": 1786438970.8540494,
+    "ast_hash": "75670ac11f4585c00024695c51493820",
+    "semantic_hash": ""
+  },
+  "macro/models/common.py": {
+    "mtime": 1786438927.5496492,
+    "ast_hash": "6759264021fe68bc6576f97bdf4144d5",
+    "semantic_hash": ""
+  },
+  "macro/models/kaldor_ssm.py": {
+    "mtime": 1786438975.1193616,
+    "ast_hash": "93c3403c7d5479de0f2a430f5836d724",
+    "semantic_hash": ""
+  },
+  "macro/models/marx_ssm.py": {
+    "mtime": 1786438927.5486493,
+    "ast_hash": "4c1e5c4fc1dfe8f44a691cb6f528b3b5",
+    "semantic_hash": ""
+  },
+  "macro/models/pasinetti_ssm.py": {
+    "mtime": 1786438927.5496492,
+    "ast_hash": "069dfaba25c45073f1ce396e9ff1839b",
+    "semantic_hash": ""
+  },
+  "macro/models/sraffa_ssm.py": {
+    "mtime": 1786438927.5456493,
+    "ast_hash": "9e409ac04f5ae1d9ab4124213e477a89",
+    "semantic_hash": ""
+  },
+  "macro/models/yang_ssm.py": {
+    "mtime": 1786438964.0721366,
+    "ast_hash": "b60d7750df1ddb80fef5c11212e24988",
+    "semantic_hash": ""
+  },
+  "macro/run_macro_experiments.py": {
+    "mtime": 1786438964.072398,
+    "ast_hash": "409bb8e6e314ba526ec2314b9a8c21bf",
+    "semantic_hash": ""
+  },
+  "tests/test_macro/test_data_pipeline.py": {
+    "mtime": 1786438927.5576494,
+    "ast_hash": "ec94575084ff6600baf6ee69d885d3e6",
+    "semantic_hash": ""
+  },
+  "tests/test_macro/test_macro_dynamics.py": {
+    "mtime": 1786438927.5556493,
+    "ast_hash": "c96559a7fbb0604f4524e78aa6174d5f",
+    "semantic_hash": ""
+  },
+  "CONTEXT_FOR_NEXT_AGENT.md": {
+    "mtime": 1786439023.5965369,
+    "ast_hash": "2541fb174b4d6f888ac8f97dda662c21",
+    "semantic_hash": ""
+  },
+  "data/raw/allen/allen_engelspause.txt": {
+    "mtime": 1786432973.8869724,
+    "ast_hash": "76b5e523c1b6f055dffff774b95e719c",
+    "semantic_hash": ""
+  },
+  "data/raw/allen/allen_engelspause.pdf": {
+    "mtime": 1786432973.365968,
+    "ast_hash": "56ccc91a192c56594242ada444c3e5cd",
     "semantic_hash": ""
   }
 }

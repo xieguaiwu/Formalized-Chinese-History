@@ -1,7 +1,38 @@
 # Progress
 
 ## Status
-✅ **Ralph Loop 1/25** — 协作基础设施搭建完成
+✅ **Ralph Loop 4/25 + Macro Phase 0.5 理论编码** (2026-08-11)
+
+---
+
+## 2026-08-11: Macro 多模型扩展 — 理论编码 + 合成验证完成 (E1-E6)
+
+### 新增（15 个文件，~800 行）
+- [x] `fch/model/macro_dynamics.py` — 6 理论确定性动力学（sim_allen/kaldor/pasinetti/sraffa/yang/marx）
+- [x] `macro/models/allen_ssm.py` — Allen 消融 4 变体（Translog/Kalecki/CD/sY）
+- [x] `macro/models/{kaldor, pasinetti, sraffa, yang, marx}_ssm.py` — 5 新理论 SSM + 恢复测试
+- [x] `macro/models/common.py` — 共享 run_mcmc（SIGALRM 超时）+ 真 WAIC
+- [x] `macro/data/allen_uk.py` — Allen (2009) 论文锚点重建 1760-1913
+- [x] `macro/data/multinational.py` — PWT/KOF/Maddison 面板 + 合成回退
+- [x] `macro/ensemble/{bma, rolling_eval, disagreement}.py` — 集成系统
+- [x] `macro/run_macro_experiments.py` — E1-E6 运行器
+- [x] `tests/test_macro/` — 23 测试（总计 75 全过）
+
+### 关键结果（在 gpu36 远程执行，656s）
+- **E1**: Allen vs Solow ΔWAIC = −431 达标；σ_KL 95% CI [0.06, 0.18] 排除 1
+- **E5**: γ_tech [0.0139, 0.0164] > 0 → Marx FROP 支持
+- **E4**: Yang τ₁/τ₂ 恢复 PASS；E2/E3/E6 合成预跑（真实面板待替换）
+- **UK 重建**: w 1770-1840 +23%（pause）vs 1840-1913 +179%；φ_K 0.10→0.32→0.27
+
+### 数据/结果
+- `macro/results/macro_e1_e6.json` — 全部实验输出
+- `results/allen_uk_replication.json` / `_remote.json` — E1 详细结果
+- 服务器: gpu36 (<SERVER_IP_REDACTED>:10212) 已部署 + .venv-macro 环境
+
+### 下一步（真实数据阶段）
+- [ ] PWT 10.01 下载验证（multinational.py 下载器已就绪）
+- [ ] UK 锚点数据跑 E1 真实 MCMC（allen_uk.py 已就绪）
+- [ ] 层次化多国模型 + 10 年回测
 
 ---
 
