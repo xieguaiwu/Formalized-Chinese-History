@@ -1,0 +1,274 @@
+{
+  "K1": {
+    "K": 1,
+    "T": 30,
+    "noise": 0.08,
+    "seeds": 20,
+    "total": 120,
+    "correct": 109,
+    "win_rate": 0.9083,
+    "per_theory": {
+      "jin": 0.9,
+      "acemoglu": 1.0,
+      "khaldun": 0.8,
+      "turchin": 0.9,
+      "beer": 0.95,
+      "olson": 0.9
+    },
+    "confusion": {
+      "jin": {
+        "jin": 18,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 2
+      },
+      "acemoglu": {
+        "jin": 0,
+        "acemoglu": 20,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 0
+      },
+      "khaldun": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 16,
+        "turchin": 1,
+        "beer": 0,
+        "olson": 3
+      },
+      "turchin": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 18,
+        "beer": 2,
+        "olson": 0
+      },
+      "beer": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 1,
+        "beer": 19,
+        "olson": 0
+      },
+      "olson": {
+        "jin": 2,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 18
+      }
+    },
+    "time_s": 19.0
+  },
+  "K3": {
+    "K": 3,
+    "T": 30,
+    "noise": 0.08,
+    "seeds": 20,
+    "total": 120,
+    "correct": 120,
+    "win_rate": 1.0,
+    "per_theory": {
+      "jin": 1.0,
+      "acemoglu": 1.0,
+      "khaldun": 1.0,
+      "turchin": 1.0,
+      "beer": 1.0,
+      "olson": 1.0
+    },
+    "confusion": {
+      "jin": {
+        "jin": 20,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 0
+      },
+      "acemoglu": {
+        "jin": 0,
+        "acemoglu": 20,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 0
+      },
+      "khaldun": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 20,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 0
+      },
+      "turchin": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 20,
+        "beer": 0,
+        "olson": 0
+      },
+      "beer": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 20,
+        "olson": 0
+      },
+      "olson": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 20
+      }
+    },
+    "time_s": 19.8
+  },
+  "K5": {
+    "K": 5,
+    "T": 30,
+    "noise": 0.08,
+    "seeds": 20,
+    "total": 120,
+    "correct": 120,
+    "win_rate": 1.0,
+    "per_theory": {
+      "jin": 1.0,
+      "acemoglu": 1.0,
+      "khaldun": 1.0,
+      "turchin": 1.0,
+      "beer": 1.0,
+      "olson": 1.0
+    },
+    "confusion": {
+      "jin": {
+        "jin": 20,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 0
+      },
+      "acemoglu": {
+        "jin": 0,
+        "acemoglu": 20,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 0
+      },
+      "khaldun": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 20,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 0
+      },
+      "turchin": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 20,
+        "beer": 0,
+        "olson": 0
+      },
+      "beer": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 20,
+        "olson": 0
+      },
+      "olson": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 20
+      }
+    },
+    "time_s": 21.1
+  },
+  "K8": {
+    "K": 8,
+    "T": 30,
+    "noise": 0.08,
+    "seeds": 20,
+    "total": 120,
+    "correct": 120,
+    "win_rate": 1.0,
+    "per_theory": {
+      "jin": 1.0,
+      "acemoglu": 1.0,
+      "khaldun": 1.0,
+      "turchin": 1.0,
+      "beer": 1.0,
+      "olson": 1.0
+    },
+    "confusion": {
+      "jin": {
+        "jin": 20,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 0
+      },
+      "acemoglu": {
+        "jin": 0,
+        "acemoglu": 20,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 0
+      },
+      "khaldun": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 20,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 0
+      },
+      "turchin": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 20,
+        "beer": 0,
+        "olson": 0
+      },
+      "beer": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 20,
+        "olson": 0
+      },
+      "olson": {
+        "jin": 0,
+        "acemoglu": 0,
+        "khaldun": 0,
+        "turchin": 0,
+        "beer": 0,
+        "olson": 20
+      }
+    },
+    "time_s": 21.4
+  }
+}

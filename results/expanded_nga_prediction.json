@@ -1,0 +1,305 @@
+{
+  "experiment": "expanded_nga_prediction",
+  "description": "Collapse prediction using all 35 Seshat NGAs as independent observations",
+  "config": {
+    "time_step": 25,
+    "horizon": 10,
+    "n_ngas_total": 35,
+    "n_ngas_with_data": 15,
+    "n_features": 30
+  },
+  "models": {
+    "logistic_l2": {
+      "c_index_mean": 0.6822900803334092,
+      "c_index_std": 0.21828036186969568,
+      "brier_mean": 0.23546714245924882,
+      "n_folds": 15
+    },
+    "gradient_boosting": {
+      "c_index_mean": 0.670179714417575,
+      "c_index_std": 0.17751523563254168,
+      "brier_mean": 0.22048757735543176,
+      "n_folds": 15
+    },
+    "random": {
+      "c_index_mean": 0.5287184715763127,
+      "c_index_std": 0.08020407365744874,
+      "brier_mean": 0.31631679266666607,
+      "n_folds": 15
+    }
+  },
+  "feature_importance": {
+    "level_Info": 0.42187832685864146,
+    "military_pressure": 0.25504307724082936,
+    "level_Gov": 0.18902997376522626,
+    "level_Infra": 0.1890214716142259,
+    "rate_CapPop": 0.11949552635038917,
+    "pop_density": 0.11055422579544553,
+    "rate_Info": 0.10600649832205934,
+    "resilience": 0.09536000957085451,
+    "level_AdmLev": 0.08971928119911313,
+    "level_CapPop": 0.08763248837762712
+  },
+  "per_nga": {
+    "Latium": {
+      "n_test": 55,
+      "n_positive": 20,
+      "civ": "Rome",
+      "logistic_l2": {
+        "c_index": 0.6,
+        "brier": 0.30289324377950805
+      },
+      "gradient_boosting": {
+        "c_index": 0.6,
+        "brier": 0.24914699374918972
+      },
+      "random": {
+        "c_index": 0.5814285714285714,
+        "brier": 0.2901881391152308
+      }
+    },
+    "Paris Basin": {
+      "n_test": 50,
+      "n_positive": 25,
+      "civ": "Europe",
+      "logistic_l2": {
+        "c_index": 0.664,
+        "brier": 0.2983498922915341
+      },
+      "gradient_boosting": {
+        "c_index": 0.5792,
+        "brier": 0.24703138066656727
+      },
+      "random": {
+        "c_index": 0.5328,
+        "brier": 0.31616649780812706
+      }
+    },
+    "Upper Egypt": {
+      "n_test": 62,
+      "n_positive": 43,
+      "civ": "Egypt",
+      "logistic_l2": {
+        "c_index": 0.6230110159118727,
+        "brier": 0.2166623141179192
+      },
+      "gradient_boosting": {
+        "c_index": 0.609547123623011,
+        "brier": 0.2155983319298866
+      },
+      "random": {
+        "c_index": 0.6303549571603427,
+        "brier": 0.2959298138014327
+      }
+    },
+    "Southern Mesopotamia": {
+      "n_test": 109,
+      "n_positive": 37,
+      "civ": "Mesopotamia",
+      "logistic_l2": {
+        "c_index": 0.8307057057057057,
+        "brier": 0.17517830739598497
+      },
+      "gradient_boosting": {
+        "c_index": 0.8507882882882883,
+        "brier": 0.20973006975358943
+      },
+      "random": {
+        "c_index": 0.5375375375375375,
+        "brier": 0.3055650507044598
+      }
+    },
+    "Susiana": {
+      "n_test": 98,
+      "n_positive": 37,
+      "civ": "Mesopotamia",
+      "logistic_l2": {
+        "c_index": 0.768276473194506,
+        "brier": 0.2082633151218534
+      },
+      "gradient_boosting": {
+        "c_index": 0.8278688524590164,
+        "brier": 0.20854074566476608
+      },
+      "random": {
+        "c_index": 0.4652193176783341,
+        "brier": 0.3412729923155448
+      }
+    },
+    "Konya Plain": {
+      "n_test": 115,
+      "n_positive": 31,
+      "civ": "Persia",
+      "logistic_l2": {
+        "c_index": 0.9258832565284179,
+        "brier": 0.14629025456973313
+      },
+      "gradient_boosting": {
+        "c_index": 0.9523809523809523,
+        "brier": 0.19822892623792907
+      },
+      "random": {
+        "c_index": 0.4930875576036866,
+        "brier": 0.33981009009725444
+      }
+    },
+    "Deccan": {
+      "n_test": 45,
+      "n_positive": 29,
+      "civ": "India_Deccan",
+      "logistic_l2": {
+        "c_index": 0.7068965517241379,
+        "brier": 0.2328783941006995
+      },
+      "gradient_boosting": {
+        "c_index": 0.5,
+        "brier": 0.23155418485097856
+      },
+      "random": {
+        "c_index": 0.6163793103448276,
+        "brier": 0.2652386194058899
+      }
+    },
+    "Cambodian Basin": {
+      "n_test": 31,
+      "n_positive": 23,
+      "civ": "SoutheastAsia",
+      "logistic_l2": {
+        "c_index": 0.7065217391304348,
+        "brier": 0.18613538304292623
+      },
+      "gradient_boosting": {
+        "c_index": 0.5,
+        "brier": 0.21378568245409177
+      },
+      "random": {
+        "c_index": 0.4076086956521739,
+        "brier": 0.40538476888166164
+      }
+    },
+    "Central Java": {
+      "n_test": 22,
+      "n_positive": 18,
+      "civ": "SoutheastAsia",
+      "logistic_l2": {
+        "c_index": 0.1388888888888889,
+        "brier": 0.16869369362668019
+      },
+      "gradient_boosting": {
+        "c_index": 0.5,
+        "brier": 0.20037605419691243
+      },
+      "random": {
+        "c_index": 0.625,
+        "brier": 0.2844301483573123
+      }
+    },
+    "Middle Yellow River Valley": {
+      "n_test": 90,
+      "n_positive": 28,
+      "civ": "China_YellowRiver",
+      "logistic_l2": {
+        "c_index": 0.6647465437788018,
+        "brier": 0.24063771503284107
+      },
+      "gradient_boosting": {
+        "c_index": 0.8225806451612904,
+        "brier": 0.21245827221360783
+      },
+      "random": {
+        "c_index": 0.3444700460829493,
+        "brier": 0.3984157941530154
+      }
+    },
+    "Kansai": {
+      "n_test": 155,
+      "n_positive": 24,
+      "civ": "Japan",
+      "logistic_l2": {
+        "c_index": 0.9599236641221374,
+        "brier": 0.09732575535130332
+      },
+      "gradient_boosting": {
+        "c_index": 0.8676844783715013,
+        "brier": 0.1831699518260134
+      },
+      "random": {
+        "c_index": 0.4860050890585242,
+        "brier": 0.3000618057057655
+      }
+    },
+    "Sogdiana": {
+      "n_test": 53,
+      "n_positive": 26,
+      "civ": "CentralAsia",
+      "logistic_l2": {
+        "c_index": 0.7037037037037037,
+        "brier": 0.18586179399993225
+      },
+      "gradient_boosting": {
+        "c_index": 0.7913105413105413,
+        "brier": 0.20588367143516348
+      },
+      "random": {
+        "c_index": 0.5626780626780626,
+        "brier": 0.2859125781471413
+      }
+    },
+    "Orkhon Valley": {
+      "n_test": 34,
+      "n_positive": 26,
+      "civ": "CentralAsia",
+      "logistic_l2": {
+        "c_index": 0.2692307692307692,
+        "brier": 0.5044726185665396
+      },
+      "gradient_boosting": {
+        "c_index": 0.28365384615384615,
+        "brier": 0.2923562039013393
+      },
+      "random": {
+        "c_index": 0.4951923076923077,
+        "brier": 0.33016029140095376
+      }
+    },
+    "Valley of Oaxaca": {
+      "n_test": 32,
+      "n_positive": 24,
+      "civ": "Mesoamerica",
+      "logistic_l2": {
+        "c_index": 0.7291666666666666,
+        "brier": 0.39476517041200665
+      },
+      "gradient_boosting": {
+        "c_index": 0.734375,
+        "brier": 0.22050506852288912
+      },
+      "random": {
+        "c_index": 0.6197916666666666,
+        "brier": 0.2689193810926469
+      }
+    },
+    "Basin of Mexico": {
+      "n_test": 76,
+      "n_positive": 23,
+      "civ": "Mesoamerica",
+      "logistic_l2": {
+        "c_index": 0.9433962264150944,
+        "brier": 0.1735992854792707
+      },
+      "gradient_boosting": {
+        "c_index": 0.6333059885151764,
+        "brier": 0.21894812292855215
+      },
+      "random": {
+        "c_index": 0.5332239540607056,
+        "brier": 0.31729591901355464
+      }
+    }
+  },
+  "comparison_12civ": {
+    "logistic_l2": 0.4706,
+    "gradient_boosting": 0.4319,
+    "random": 0.5089
+  }
+}

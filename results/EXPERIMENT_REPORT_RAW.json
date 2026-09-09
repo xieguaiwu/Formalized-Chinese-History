@@ -1,0 +1,171 @@
+{
+  "config": {
+    "T": 80,
+    "N": 3,
+    "repair_t": 40,
+    "warmup": 400,
+    "samples": 400,
+    "seed": 42
+  },
+  "hardware": {
+    "jax": "0.6.2",
+    "numpyro": "0.19.0",
+    "gpu": "cuda:0"
+  },
+  "data": {
+    "dyn_0": {
+      "I_range": [
+        0.8805867433547974,
+        0.8999999761581421
+      ],
+      "D_range": [
+        0.0434984415769577,
+        0.14124421775341034
+      ],
+      "B_max": 0.15915141999721527,
+      "B_at_end": 0.09932643920183182,
+      "true_gamma": 0.003000000026077032,
+      "true_rho": 0.699999988079071
+    },
+    "dyn_1": {
+      "I_range": [
+        0.8832590579986572,
+        0.8999999761581421
+      ],
+      "D_range": [
+        0.05040904879570007,
+        0.14087063074111938
+      ],
+      "B_max": 0.15835849940776825,
+      "B_at_end": 0.10584452748298645,
+      "true_gamma": 0.0024999999441206455,
+      "true_rho": 0.6499999761581421
+    },
+    "dyn_2": {
+      "I_range": [
+        0.878140926361084,
+        0.8999999761581421
+      ],
+      "D_range": [
+        0.03655040264129639,
+        0.141617551445961
+      ],
+      "B_max": 0.15994757413864136,
+      "B_at_end": 0.09265326708555222,
+      "true_gamma": 0.0035000001080334187,
+      "true_rho": 0.75
+    }
+  },
+  "tiers": {
+    "T1_logistic": {
+      "time_s": 8.4,
+      "accuracy": 1.0,
+      "waic": null,
+      "w_mean": [
+        -3.5738,
+        -5.3403,
+        -1.4426
+      ]
+    },
+    "T2_ar1": {
+      "time_s": 7.6,
+      "phi_mean": 0.9925,
+      "phi_std": 0.0122,
+      "waic": null
+    },
+    "T4_ssm_flat": {
+      "time_s": 18.8,
+      "gamma_mean": 0.00212,
+      "gamma_std": 0.00081,
+      "gamma_true": 0.003000000026077032,
+      "waic": null
+    },
+    "T5_ssm_edges": {
+      "time_s": 27.2,
+      "gamma_mean": 0.00392,
+      "rho_mean": 0.70261,
+      "gamma_true": 0.003000000026077032,
+      "rho_true": 0.699999988079071,
+      "waic": null
+    },
+    "T6_hierarchical": {
+      "time_s": 182.9,
+      "mu_gamma_mean": 0.00146,
+      "mu_gamma_true": 0.003,
+      "mu_rho_mean": 0.67533,
+      "mu_rho_true": 0.7,
+      "B_crit_mean": 1.515,
+      "theta_mean": 0.1302,
+      "waic": null
+    },
+    "T4_rhat": {
+      "gamma": NaN,
+      "sigma": NaN
+    },
+    "T5_rhat": {
+      "gamma": NaN,
+      "rho": NaN,
+      "sigma": NaN
+    }
+  },
+  "ablation": {
+    "full": {
+      "time_s": 26.3,
+      "gamma_mean": 0.00392,
+      "rho_mean": 0.70261,
+      "waic": null
+    },
+    "no_repair": {
+      "time_s": 24.6,
+      "gamma_mean": 0.00204,
+      "rho_mean": 0.50075,
+      "waic": null
+    },
+    "no_decay": {
+      "time_s": 15.7,
+      "gamma_mean": 1.80699,
+      "rho_mean": 0.65488,
+      "waic": null
+    },
+    "no_edges": {
+      "time_s": 12.7,
+      "gamma_mean": 1.96953,
+      "rho_mean": 0.48181,
+      "waic": null
+    }
+  },
+  "sbc": {
+    "n_simulations": 20,
+    "n_total": 20,
+    "recovery_rate": 0.15,
+    "gamma_ks_p": 0.0,
+    "rho_ks_p": 0.0003,
+    "gamma_sbc_pass": "False",
+    "rho_sbc_pass": "False",
+    "ranks_gamma": [
+      1.0,
+      0.5,
+      1.0,
+      0.4,
+      0.975,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.14
+    ],
+    "ranks_rho": [
+      0.965,
+      0.0,
+      0.935,
+      0.4,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  "total_time_s": 6007.2
+}

@@ -1,0 +1,187 @@
+{
+  "hw": {
+    "jax": "0.6.2",
+    "gpu": "cuda:0"
+  },
+  "config": {
+    "T": 80,
+    "N": 3,
+    "tier_warmup": 200,
+    "tier_samples": 200,
+    "sbc_warmup": 500,
+    "sbc_samples": 500,
+    "chains": 2,
+    "seeds": [
+      42,
+      123
+    ],
+    "chain_method": "sequential",
+    "init": "init_to_median"
+  },
+  "tiers": {
+    "T1_logistic": {
+      "time_s": 26.0,
+      "accuracy": 1.0,
+      "rhat": {
+        "w": {
+          "dim0": 0.99886,
+          "dim1": 0.99668,
+          "dim2": 1.00443
+        }
+      },
+      "waic": 17.1,
+      "lppd": -8.414,
+      "p_waic": 0.134
+    },
+    "T2_ar1": {
+      "time_s": 23.9,
+      "phi": 0.9913,
+      "rhat": {
+        "p": 0.99508,
+        "s": 1.00188
+      },
+      "waic": -414.3,
+      "lppd": 243.68,
+      "p_waic": 36.53
+    },
+    "T4_ssm_flat": {
+      "time_s": 39.5,
+      "gamma_mean": 0.00196,
+      "gamma_true": 0.003000000026077032,
+      "rhat": {
+        "g": 1.00321,
+        "s": 0.99924
+      },
+      "waic": -181.6,
+      "lppd": 91.389,
+      "p_waic": 0.607
+    },
+    "T5_ssm_edges": {
+      "time_s": 154.9,
+      "gamma_mean": 0.003,
+      "gamma_true": 0.003000000026077032,
+      "rho_mean": 0.7,
+      "rho_true": 0.699999988079071,
+      "rhat": {
+        "g": 1.066,
+        "r": 1.04889,
+        "s": 6.42669
+      },
+      "waic": -1980.3,
+      "lppd": 1059.33,
+      "p_waic": 69.172
+    },
+    "T6_hier": {
+      "time_s": 2403.1,
+      "mu_gamma": 0.00299,
+      "mu_gamma_true": 0.003,
+      "mu_rho": 0.71655,
+      "mu_rho_true": 0.7,
+      "rhat": {
+        "kr": 1.34302,
+        "mg": 1.13088,
+        "mr": 2.50622,
+        "sg": 9.99403,
+        "so": 16.78248,
+        "zg": {
+          "dim0": 1.01185,
+          "dim1": 13.50318,
+          "dim2": 6.92381
+        },
+        "zr": {
+          "dim0": 2.44827,
+          "dim1": 1.99309,
+          "dim2": 2.65905
+        }
+      },
+      "waic": -2404.6,
+      "lppd": 2558.683,
+      "p_waic": 1356.387
+    }
+  },
+  "ablation": {
+    "full": {
+      "time_s": 61.7,
+      "gamma": 0.00373,
+      "rho": 0.69921,
+      "rhat": {
+        "g": 0.99816,
+        "r": 1.00151,
+        "s": 1.01795
+      },
+      "waic": -420.2
+    },
+    "no_repair": {
+      "time_s": 63.1,
+      "gamma": 0.00195,
+      "rho": 0.48527,
+      "rhat": {
+        "g": 0.99967,
+        "r": 1.00287,
+        "s": 0.99821
+      },
+      "waic": -179.7
+    },
+    "no_decay": {
+      "time_s": 54.1,
+      "gamma": 1.69106,
+      "rho": 0.65507,
+      "rhat": {
+        "g": 1.00495,
+        "r": 0.99998,
+        "s": 1.00815
+      },
+      "waic": -429.5
+    },
+    "no_edges": {
+      "time_s": 62.3,
+      "gamma": 1.84022,
+      "rho": 0.48492,
+      "rhat": {
+        "g": 1.01243,
+        "r": 0.99978,
+        "s": 1.01146
+      },
+      "waic": -190.7
+    }
+  },
+  "sbc": {
+    "n_sims": 18,
+    "n_attempted": 20,
+    "recovery": 0.611,
+    "gamma_ks_stat": 0.5,
+    "gamma_ks_p": 0.0001,
+    "gamma_pass": "False",
+    "rho_ks_stat": 0.4444,
+    "rho_ks_p": 0.0009,
+    "rho_pass": "False",
+    "sbc_warmup": 500,
+    "sbc_samples": 500,
+    "gamma_prior": "LogNormal(0,2)",
+    "rho_prior": "Beta(1,1)"
+  },
+  "total_s": 2647.4,
+  "model_comparison": {
+    "T1_logistic": {
+      "waic": 17.0955810546875,
+      "p_waic": 0.134
+    },
+    "T2_ar1": {
+      "waic": -414.2995910644531,
+      "p_waic": 36.53
+    },
+    "T4_ssm_flat": {
+      "waic": -181.56454467773438,
+      "p_waic": 0.607
+    },
+    "T5_ssm_edges": {
+      "waic": -1980.31494140625,
+      "p_waic": 69.172
+    },
+    "T6_hier": {
+      "waic": -2404.592041015625,
+      "p_waic": 1356.387
+    },
+    "best_waic": "T6_hier"
+  }
+}

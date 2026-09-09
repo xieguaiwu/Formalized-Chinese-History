@@ -1,0 +1,75 @@
+/usr/local/lib/python3.10/dist-packages/arviz/stats/stats.py:1652: UserWarning: For one or more samples the posterior variance of the log predictive densities exceeds 0.4. This could be indication of WAIC starting to fail. 
+See http://arxiv.org/abs/1507.04544 for details
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/arviz/stats/stats.py:1652: UserWarning: For one or more samples the posterior variance of the log predictive densities exceeds 0.4. This could be indication of WAIC starting to fail. 
+See http://arxiv.org/abs/1507.04544 for details
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/arviz/stats/stats.py:1652: UserWarning: For one or more samples the posterior variance of the log predictive densities exceeds 0.4. This could be indication of WAIC starting to fail. 
+See http://arxiv.org/abs/1507.04544 for details
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/arviz/stats/stats.py:1652: UserWarning: For one or more samples the posterior variance of the log predictive densities exceeds 0.4. This could be indication of WAIC starting to fail. 
+See http://arxiv.org/abs/1507.04544 for details
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/arviz/stats/stats.py:1652: UserWarning: For one or more samples the posterior variance of the log predictive densities exceeds 0.4. This could be indication of WAIC starting to fail. 
+See http://arxiv.org/abs/1507.04544 for details
+  warnings.warn(
+arviz - WARNING - Shape validation failed: input_shape: (1, 400), minimum_shape: (chains=2, draws=4)
+/usr/local/lib/python3.10/dist-packages/arviz/data/base.py:272: UserWarning: More chains (500) than draws (3). Passed array should have shape (chains, draws, *shape)
+  warnings.warn(
+arviz - WARNING - Array contains NaN-value.
+============================================================
+  FCH EXPERIMENT — 6-Tier + Ablation + SBC
+============================================================
+
+  GPU: cuda:0 | T=80 N=3
+  Data generated. B range: [0.041, 0.160]
+
+─── TIER 1: Logistic Regression ───
+  8s | accuracy=1.000
+─── TIER 2: AR(1) Baseline ───
+  8s | phi=0.993
+─── TIER 4: SSM 2D Flat Priors ───
+  19s | gamma: 0.0030→0.0021
+─── TIER 5: SSM Theory Edges ───
+  27s | g:0.0030→0.0039 | r:0.70→0.7026
+─── TIER 6: Hierarchical Non-Centered ───
+  183s | mug:0.0030→0.0015 | mur:0.70→0.6753
+
+─── STRUCTURAL ABLATION ───
+  full        : 26s | WAIC=nan
+  no_repair   : 25s | WAIC=nan
+  no_decay    : 16s | WAIC=nan
+  no_edges    : 13s | WAIC=nan
+
+─── SBC: 20 Simulations ───
+  Completed: 20/20 | Recovery: 3/20
+  Gamma KS: p=0.000 FAIL
+  Rho KS:   p=0.000 FAIL
+
+─── Convergence Diagnostics ───
+  T4 R-hat: 2 params, max deviation nan
+  T5 R-hat: 3 params, max deviation nan
+  R-hat unavailable: only length-1 arrays can be converted to Python scalars
+
+============================================================
+  EXPERIMENT COMPLETE
+============================================================
+
+  Total time: 6007s (100.1 min)
+
+  TIER COMPARISON:
+    T1_logistic         :      8s | n/a
+    T2_ar1              :      8s | n/a
+    T4_ssm_flat         :     19s | n/a
+    T5_ssm_edges        :     27s | n/a
+    T6_hierarchical     :    183s | n/a
+
+  ABLATION (ΔWAIC from T5):
+
+  SBC: 20/20 sims
+    Recovery: 15%
+    Gamma KS: p=0.000
+    Rho KS:   p=0.000
+
+  Report saved: /root/fch/experiment_report.json
+============================================================

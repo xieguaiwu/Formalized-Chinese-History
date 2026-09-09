@@ -1,0 +1,74 @@
+GPU: cuda:0 | T=100 | Ralph Loop 2: Theory Discrimination
+======================================================================
+
+──────────────────────────────────────────────────────────────────────
+DATA FROM: JIN
+──────────────────────────────────────────────────────────────────────
+  Fit: full           ... /root/Formalized-Chinese-History/experiment_ralph2.py:267: UserWarning: Sample's batch dimension size 400 is different from the provided 1 num_samples argument. Defaulting to 400.
+  pred = Predictive(mk_model(), samples, num_samples=1)(
+MSE=0.000000 [2654s]
+  Fit: no_jin         ... MSE=0.000000 [65s]
+  Fit: no_ac          ... MSE=0.000000 [2991s]
+  Fit: no_turchin     ... MSE=0.000000 [3124s]
+  Fit: no_olson       ... MSE=0.000000 [3025s]
+  Fit: only_jin       ... MSE=0.000000 [2350s]
+  Fit: only_ac        ... MSE=0.000000 [76s]
+  Fit: only_tu        ... MSE=0.000000 [78s]
+  Fit: only_ol        ... MSE=0.000000 [78s]
+  ✅ CORRECT: 'jin' identified as best single-theory model
+  Edge ΔMSE: no_jin=+0.000000  no_ac=+0.000000  no_turchin=+0.000000  no_olson=+0.000000  
+
+──────────────────────────────────────────────────────────────────────
+DATA FROM: ACEMOGLU
+──────────────────────────────────────────────────────────────────────
+  Fit: full           ... MSE=0.000000 [697s]
+  Fit: no_jin         ... MSE=0.000000 [82s]
+  Fit: no_ac          ... MSE=0.000000 [582s]
+  Fit: no_turchin     ... MSE=0.000000 [421s]
+  Fit: no_olson       ... MSE=0.000000 [516s]
+  Fit: only_jin       ... MSE=0.000000 [358s]
+  Fit: only_ac        ... MSE=0.000000 [78s]
+  Fit: only_tu        ... MSE=0.000000 [77s]
+  Fit: only_ol        ... MSE=0.000000 [82s]
+  ❌ WRONG: data from acemoglu, best fit by only_jin
+  Edge ΔMSE: no_jin=+0.000000  no_ac=+0.000000  no_turchin=+0.000000  no_olson=+0.000000  
+
+──────────────────────────────────────────────────────────────────────
+DATA FROM: TURCHIN
+──────────────────────────────────────────────────────────────────────
+  Fit: full           ... MSE=0.000000 [647s]
+  Fit: no_jin         ... MSE=0.000000 [117s]
+  Fit: no_ac          ... MSE=0.000000 [567s]
+  Fit: no_turchin     ... MSE=0.000000 [489s]
+  Fit: no_olson       ... MSE=0.000000 [563s]
+  Fit: only_jin       ... MSE=0.000000 [470s]
+  Fit: only_ac        ... MSE=0.000000 [107s]
+  Fit: only_tu        ... MSE=0.000000 [101s]
+  Fit: only_ol        ... MSE=0.000000 [112s]
+  ❌ WRONG: data from turchin, best fit by only_jin
+  Edge ΔMSE: no_jin=+0.000000  no_ac=+0.000000  no_turchin=+0.000000  no_olson=+0.000000  
+
+──────────────────────────────────────────────────────────────────────
+DATA FROM: OLSON
+──────────────────────────────────────────────────────────────────────
+  Fit: full           ... MSE=0.000000 [461s]
+  Fit: no_jin         ... MSE=0.000000 [82s]
+  Fit: no_ac          ... MSE=0.000000 [401s]
+  Fit: no_turchin     ... MSE=0.000000 [417s]
+  Fit: no_olson       ... MSE=0.000000 [490s]
+  Fit: only_jin       ... MSE=0.000000 [360s]
+  Fit: only_ac        ... MSE=0.000000 [92s]
+  Fit: only_tu        ... MSE=0.000000 [95s]
+  Fit: only_ol        ... MSE=0.000000 [91s]
+  ❌ WRONG: data from olson, best fit by only_jin
+  Edge ΔMSE: no_jin=+0.000000  no_ac=+0.000000  no_turchin=+0.000000  no_olson=+0.000000  
+
+======================================================================
+DISCRIMINATION MATRIX (single-theory model with best fit)
+======================================================================
+Data\ Best Fit    Traceback (most recent call last):
+  File "/root/Formalized-Chinese-History/experiment_ralph2.py", line 372, in <module>
+    main()
+  File "/root/Formalized-Chinese-History/experiment_ralph2.py", line 329, in main
+    header += f"  only_{k:<10}"
+UnboundLocalError: local variable 'header' referenced before assignment

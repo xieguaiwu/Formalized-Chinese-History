@@ -1,0 +1,96 @@
+{
+  "results": {
+    "Rome": {
+      "gamma": 0.006348,
+      "gamma_std": 0.004729,
+      "rho": 0.4029,
+      "rho_std": 0.2466,
+      "time": 36.2,
+      "T": 89,
+      "valid_pct": 100.0,
+      "n_repair_events": 5,
+      "repair_years": [
+        -503,
+        -28,
+        247,
+        322,
+        472
+      ]
+    },
+    "China_YellowRiver": {
+      "gamma": 0.051212,
+      "gamma_std": 0.012022,
+      "rho": 0.0206,
+      "rho_std": 0.0147,
+      "time": 58.4,
+      "T": 157,
+      "valid_pct": 100.0,
+      "n_repair_events": 10,
+      "repair_years": [
+        -225,
+        -200,
+        0,
+        25,
+        600,
+        625,
+        950,
+        1275,
+        1375,
+        1650
+      ]
+    },
+    "Mesopotamia": {
+      "gamma": 0.066222,
+      "gamma_std": 0.019445,
+      "rho": 0.2573,
+      "rho_std": 0.0833,
+      "time": 76.9,
+      "T": 197,
+      "valid_pct": 100.0,
+      "n_repair_events": 6,
+      "repair_years": [
+        -2325,
+        -2100,
+        -1800,
+        -1375,
+        -625,
+        750
+      ]
+    },
+    "Japan": {
+      "gamma": 0.177328,
+      "gamma_std": 0.067265,
+      "rho": 0.0371,
+      "rho_std": 0.0294,
+      "time": 32.6,
+      "T": 95,
+      "valid_pct": 100.0,
+      "n_repair_events": 5,
+      "repair_years": [
+        250,
+        850,
+        1175,
+        1325,
+        1600
+      ]
+    },
+    "Mesoamerica": {
+      "gamma": 0.077489,
+      "gamma_std": 0.018016,
+      "rho": 0.0528,
+      "rho_std": 0.0355,
+      "time": 57.6,
+      "T": 141,
+      "valid_pct": 100.0,
+      "n_repair_events": 4,
+      "repair_years": [
+        100,
+        800,
+        1325,
+        1425
+      ]
+    }
+  },
+  "time": 336.3,
+  "version": "v3-b3"
+}

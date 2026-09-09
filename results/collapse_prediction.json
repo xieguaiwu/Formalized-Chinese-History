@@ -1,0 +1,816 @@
+{
+  "experiment": "collapse_prediction",
+  "config": {
+    "horizon": 10,
+    "noise": 0.02,
+    "time_step": 25,
+    "n_civilizations": 12
+  },
+  "results": {
+    "loco_c_index": {
+      "combined": 0.5571,
+      "jin": 0.4901,
+      "turchin": 0.4622,
+      "olson": 0.4446,
+      "khaldun": 0.4285,
+      "acemoglu": 0.4409,
+      "beer": 0.4799,
+      "random": 0.4779
+    },
+    "loco_brier": {
+      "combined": 0.2574,
+      "jin": 0.2617,
+      "turchin": 0.2614,
+      "olson": 0.2539,
+      "khaldun": 0.2611,
+      "acemoglu": 0.2505,
+      "beer": 0.2538,
+      "random": 0.3402
+    },
+    "feature_importance": {
+      "beer_feedback": 0.070862,
+      "acemoglu_extractive": 0.058697,
+      "turchin_pop_burden": 0.041175,
+      "turchin_population": 0.035732,
+      "acemoglu_extraction_pressure": 0.035215,
+      "jin_ideology": 0.033039,
+      "turchin_elite": 0.031454,
+      "years_since_repair": 0.01571,
+      "jin_brittleness": 0.014119,
+      "fragility_composite": 0.011433,
+      "beer_deviation": 0.008969,
+      "long_peace": 0.008684,
+      "khaldun_luxury": 0.008642,
+      "turchin_elite_pressure": 0.008474,
+      "beer_instability": 0.008339,
+      "khaldun_asabiyya": 0.007154,
+      "jin_ideology_gap": 0.005421,
+      "olson_groups": 0.004445,
+      "khaldun_asabiyya_rate": 0.003386,
+      "turchin_fiscal": 0.003286,
+      "khaldun_decadence": 0.003152,
+      "jin_d_econ": 0.00281,
+      "acemoglu_quality": 0.002717,
+      "turchin_elite_rate": 0.0027,
+      "jin_d_pol": 0.002512,
+      "olson_efficiency": 0.002158,
+      "olson_efficiency_rate": 0.002137,
+      "acemoglu_quality_rate": 0.002018,
+      "resilience_composite": 0.001503,
+      "jin_integration_rate": 0.001081,
+      "olson_sclerosis": 0.000618,
+      "khaldun_luxury_rate": 0.00031,
+      "beer_control_gap": 0.000235,
+      "olson_group_rate": 0.000229,
+      "jin_brittleness_rate": 7.8e-05,
+      "turchin_elite_pressure_rate": -1.4e-05,
+      "acemoglu_extractive_rate": -6.1e-05,
+      "recent_repair": -6.3e-05,
+      "beer_deviation_rate": -0.0001,
+      "jin_ideology_rate": -0.000193,
+      "jin_integration": -0.00026,
+      "beer_feedback_rate": -0.000342,
+      "turchin_pop_rate": -0.000806
+    },
+    "per_civilization": {
+      "China_YellowRiver": {
+        "T": 157,
+        "n_events": 10,
+        "time_span": "-2000\u20131911",
+        "models": {
+          "combined": {
+            "c_index": 0.6961,
+            "brier": 0.2205
+          },
+          "jin": {
+            "c_index": 0.3692,
+            "brier": 0.2714
+          },
+          "turchin": {
+            "c_index": 0.3421,
+            "brier": 0.2861
+          },
+          "olson": {
+            "c_index": 0.5424,
+            "brier": 0.2583
+          },
+          "khaldun": {
+            "c_index": 0.2273,
+            "brier": 0.3045
+          },
+          "acemoglu": {
+            "c_index": 0.6396,
+            "brier": 0.24
+          },
+          "beer": {
+            "c_index": 0.5395,
+            "brier": 0.2542
+          },
+          "random": {
+            "c_index": 0.4968,
+            "brier": 0.3269
+          }
+        }
+      },
+      "Rome": {
+        "T": 89,
+        "n_events": 5,
+        "time_span": "-753\u20131453",
+        "models": {
+          "combined": {
+            "c_index": 0.3825,
+            "brier": 0.29
+          },
+          "jin": {
+            "c_index": 0.3887,
+            "brier": 0.2788
+          },
+          "turchin": {
+            "c_index": 0.3575,
+            "brier": 0.2807
+          },
+          "olson": {
+            "c_index": 0.535,
+            "brier": 0.253
+          },
+          "khaldun": {
+            "c_index": 0.4521,
+            "brier": 0.2594
+          },
+          "acemoglu": {
+            "c_index": 0.5456,
+            "brier": 0.2462
+          },
+          "beer": {
+            "c_index": 0.4785,
+            "brier": 0.2537
+          },
+          "random": {
+            "c_index": 0.41,
+            "brier": 0.3838
+          }
+        }
+      },
+      "Mesopotamia": {
+        "T": 197,
+        "n_events": 6,
+        "time_span": "-3000\u20131900",
+        "models": {
+          "combined": {
+            "c_index": 0.6066,
+            "brier": 0.2185
+          },
+          "jin": {
+            "c_index": 0.4652,
+            "brier": 0.252
+          },
+          "turchin": {
+            "c_index": 0.4298,
+            "brier": 0.2521
+          },
+          "olson": {
+            "c_index": 0.5166,
+            "brier": 0.2336
+          },
+          "khaldun": {
+            "c_index": 0.36,
+            "brier": 0.2601
+          },
+          "acemoglu": {
+            "c_index": 0.4883,
+            "brier": 0.2374
+          },
+          "beer": {
+            "c_index": 0.4175,
+            "brier": 0.2539
+          },
+          "random": {
+            "c_index": 0.5169,
+            "brier": 0.3289
+          }
+        }
+      },
+      "Japan": {
+        "T": 95,
+        "n_events": 5,
+        "time_span": "-500\u20131868",
+        "models": {
+          "combined": {
+            "c_index": 0.6229,
+            "brier": 0.2595
+          },
+          "jin": {
+            "c_index": 0.666,
+            "brier": 0.2529
+          },
+          "turchin": {
+            "c_index": 0.5105,
+            "brier": 0.2616
+          },
+          "olson": {
+            "c_index": 0.4632,
+            "brier": 0.2637
+          },
+          "khaldun": {
+            "c_index": 0.6489,
+            "brier": 0.2554
+          },
+          "acemoglu": {
+            "c_index": 0.5742,
+            "brier": 0.2592
+          },
+          "beer": {
+            "c_index": 0.5224,
+            "brier": 0.269
+          },
+          "random": {
+            "c_index": 0.3996,
+            "brier": 0.392
+          }
+        }
+      },
+      "Mesoamerica": {
+        "T": 141,
+        "n_events": 4,
+        "time_span": "-2000\u20131521",
+        "models": {
+          "combined": {
+            "c_index": 0.4458,
+            "brier": 0.2515
+          },
+          "jin": {
+            "c_index": 0.7848,
+            "brier": 0.2257
+          },
+          "turchin": {
+            "c_index": 0.4709,
+            "brier": 0.244
+          },
+          "olson": {
+            "c_index": 0.5496,
+            "brier": 0.2264
+          },
+          "khaldun": {
+            "c_index": 0.5371,
+            "brier": 0.2193
+          },
+          "acemoglu": {
+            "c_index": 0.1203,
+            "brier": 0.2178
+          },
+          "beer": {
+            "c_index": 0.5436,
+            "brier": 0.2172
+          },
+          "random": {
+            "c_index": 0.4624,
+            "brier": 0.3103
+          }
+        }
+      },
+      "India_Deccan": {
+        "T": 93,
+        "n_events": 8,
+        "time_span": "-500\u20131800",
+        "models": {
+          "combined": {
+            "c_index": 0.5467,
+            "brier": 0.3261
+          },
+          "jin": {
+            "c_index": 0.479,
+            "brier": 0.3056
+          },
+          "turchin": {
+            "c_index": 0.4483,
+            "brier": 0.3089
+          },
+          "olson": {
+            "c_index": 0.444,
+            "brier": 0.2911
+          },
+          "khaldun": {
+            "c_index": 0.3883,
+            "brier": 0.304
+          },
+          "acemoglu": {
+            "c_index": 0.3458,
+            "brier": 0.2795
+          },
+          "beer": {
+            "c_index": 0.5541,
+            "brier": 0.2951
+          },
+          "random": {
+            "c_index": 0.5444,
+            "brier": 0.2961
+          }
+        }
+      },
+      "CentralAsia": {
+        "T": 81,
+        "n_events": 5,
+        "time_span": "-500\u20131500",
+        "models": {
+          "combined": {
+            "c_index": 0.4483,
+            "brier": 0.283
+          },
+          "jin": {
+            "c_index": 0.4318,
+            "brier": 0.2885
+          },
+          "turchin": {
+            "c_index": 0.5689,
+            "brier": 0.2683
+          },
+          "olson": {
+            "c_index": 0.3596,
+            "brier": 0.2697
+          },
+          "khaldun": {
+            "c_index": 0.4176,
+            "brier": 0.2766
+          },
+          "acemoglu": {
+            "c_index": 0.3771,
+            "brier": 0.2645
+          },
+          "beer": {
+            "c_index": 0.4005,
+            "brier": 0.2718
+          },
+          "random": {
+            "c_index": 0.4496,
+            "brier": 0.3553
+          }
+        }
+      },
+      "Egypt": {
+        "T": 149,
+        "n_events": 7,
+        "time_span": "-3000\u2013700",
+        "models": {
+          "combined": {
+            "c_index": 0.5883,
+            "brier": 0.2458
+          },
+          "jin": {
+            "c_index": 0.4418,
+            "brier": 0.2567
+          },
+          "turchin": {
+            "c_index": 0.5157,
+            "brier": 0.2445
+          },
+          "olson": {
+            "c_index": 0.4587,
+            "brier": 0.2467
+          },
+          "khaldun": {
+            "c_index": 0.4234,
+            "brier": 0.2506
+          },
+          "acemoglu": {
+            "c_index": 0.5294,
+            "brier": 0.2482
+          },
+          "beer": {
+            "c_index": 0.4661,
+            "brier": 0.246
+          },
+          "random": {
+            "c_index": 0.48,
+            "brier": 0.3433
+          }
+        }
+      },
+      "Andean": {
+        "T": 105,
+        "n_events": 6,
+        "time_span": "-1000\u20131600",
+        "models": {
+          "combined": {
+            "c_index": 0.6183,
+            "brier": 0.2302
+          },
+          "jin": {
+            "c_index": 0.4777,
+            "brier": 0.2494
+          },
+          "turchin": {
+            "c_index": 0.5478,
+            "brier": 0.2486
+          },
+          "olson": {
+            "c_index": 0.387,
+            "brier": 0.2519
+          },
+          "khaldun": {
+            "c_index": 0.5185,
+            "brier": 0.2444
+          },
+          "acemoglu": {
+            "c_index": 0.5301,
+            "brier": 0.2419
+          },
+          "beer": {
+            "c_index": 0.5878,
+            "brier": 0.2356
+          },
+          "random": {
+            "c_index": 0.4954,
+            "brier": 0.3224
+          }
+        }
+      },
+      "Persia": {
+        "T": 89,
+        "n_events": 6,
+        "time_span": "-600\u20131600",
+        "models": {
+          "combined": {
+            "c_index": 0.6451,
+            "brier": 0.2427
+          },
+          "jin": {
+            "c_index": 0.4177,
+            "brier": 0.2596
+          },
+          "turchin": {
+            "c_index": 0.5208,
+            "brier": 0.2512
+          },
+          "olson": {
+            "c_index": 0.4983,
+            "brier": 0.2543
+          },
+          "khaldun": {
+            "c_index": 0.5109,
+            "brier": 0.2573
+          },
+          "acemoglu": {
+            "c_index": 0.3866,
+            "brier": 0.2584
+          },
+          "beer": {
+            "c_index": 0.5396,
+            "brier": 0.2494
+          },
+          "random": {
+            "c_index": 0.4789,
+            "brier": 0.3543
+          }
+        }
+      },
+      "SoutheastAsia": {
+        "T": 61,
+        "n_events": 4,
+        "time_span": "0\u20131500",
+        "models": {
+          "combined": {
+            "c_index": 0.6824,
+            "brier": 0.2228
+          },
+          "jin": {
+            "c_index": 0.4843,
+            "brier": 0.252
+          },
+          "turchin": {
+            "c_index": 0.441,
+            "brier": 0.238
+          },
+          "olson": {
+            "c_index": 0.2227,
+            "brier": 0.2485
+          },
+          "khaldun": {
+            "c_index": 0.4425,
+            "brier": 0.245
+          },
+          "acemoglu": {
+            "c_index": 0.3445,
+            "brier": 0.2573
+          },
+          "beer": {
+            "c_index": 0.3714,
+            "brier": 0.2342
+          },
+          "random": {
+            "c_index": 0.5531,
+            "brier": 0.3008
+          }
+        }
+      },
+      "Europe": {
+        "T": 107,
+        "n_events": 5,
+        "time_span": "-800\u20131850",
+        "models": {
+          "combined": {
+            "c_index": 0.4019,
+            "brier": 0.2979
+          },
+          "jin": {
+            "c_index": 0.4752,
+            "brier": 0.2474
+          },
+          "turchin": {
+            "c_index": 0.3927,
+            "brier": 0.2526
+          },
+          "olson": {
+            "c_index": 0.3579,
+            "brier": 0.2493
+          },
+          "khaldun": {
+            "c_index": 0.2149,
+            "brier": 0.257
+          },
+          "acemoglu": {
+            "c_index": 0.4099,
+            "brier": 0.2552
+          },
+          "beer": {
+            "c_index": 0.3378,
+            "brier": 0.2653
+          },
+          "random": {
+            "c_index": 0.4485,
+            "brier": 0.3676
+          }
+        }
+      }
+    },
+    "calibration": {
+      "bin_centers": [
+        0.05,
+        0.15,
+        0.25,
+        0.35,
+        0.45,
+        0.55,
+        0.65,
+        0.75,
+        0.85,
+        0.95
+      ],
+      "observed_frequencies": [
+        0.0,
+        0.4286,
+        0.4601,
+        0.3412,
+        0.4231,
+        0.453,
+        0.5647,
+        0.2,
+        0.6667,
+        1.0
+      ],
+      "bin_counts": [
+        0,
+        21,
+        163,
+        296,
+        364,
+        287,
+        85,
+        15,
+        9,
+        4
+      ],
+      "ece": 0.07853697749196145
+    },
+    "raw": {
+      "c_index_per_fold": {
+        "combined": [
+          0.6961,
+          0.3825,
+          0.6066,
+          0.6229,
+          0.4458,
+          0.5467,
+          0.4483,
+          0.5883,
+          0.6183,
+          0.6451,
+          0.6824,
+          0.4019
+        ],
+        "jin": [
+          0.3692,
+          0.3887,
+          0.4652,
+          0.666,
+          0.7848,
+          0.479,
+          0.4318,
+          0.4418,
+          0.4777,
+          0.4177,
+          0.4843,
+          0.4752
+        ],
+        "turchin": [
+          0.3421,
+          0.3575,
+          0.4298,
+          0.5105,
+          0.4709,
+          0.4483,
+          0.5689,
+          0.5157,
+          0.5478,
+          0.5208,
+          0.441,
+          0.3927
+        ],
+        "olson": [
+          0.5424,
+          0.535,
+          0.5166,
+          0.4632,
+          0.5496,
+          0.444,
+          0.3596,
+          0.4587,
+          0.387,
+          0.4983,
+          0.2227,
+          0.3579
+        ],
+        "khaldun": [
+          0.2273,
+          0.4521,
+          0.36,
+          0.6489,
+          0.5371,
+          0.3883,
+          0.4176,
+          0.4234,
+          0.5185,
+          0.5109,
+          0.4425,
+          0.2149
+        ],
+        "acemoglu": [
+          0.6396,
+          0.5456,
+          0.4883,
+          0.5742,
+          0.1203,
+          0.3458,
+          0.3771,
+          0.5294,
+          0.5301,
+          0.3866,
+          0.3445,
+          0.4099
+        ],
+        "beer": [
+          0.5395,
+          0.4785,
+          0.4175,
+          0.5224,
+          0.5436,
+          0.5541,
+          0.4005,
+          0.4661,
+          0.5878,
+          0.5396,
+          0.3714,
+          0.3378
+        ],
+        "random": [
+          0.4968,
+          0.41,
+          0.5169,
+          0.3996,
+          0.4624,
+          0.5444,
+          0.4496,
+          0.48,
+          0.4954,
+          0.4789,
+          0.5531,
+          0.4485
+        ]
+      },
+      "brier_per_fold": {
+        "combined": [
+          0.2205,
+          0.29,
+          0.2185,
+          0.2595,
+          0.2515,
+          0.3261,
+          0.283,
+          0.2458,
+          0.2302,
+          0.2427,
+          0.2228,
+          0.2979
+        ],
+        "jin": [
+          0.2714,
+          0.2788,
+          0.252,
+          0.2529,
+          0.2257,
+          0.3056,
+          0.2885,
+          0.2567,
+          0.2494,
+          0.2596,
+          0.252,
+          0.2474
+        ],
+        "turchin": [
+          0.2861,
+          0.2807,
+          0.2521,
+          0.2616,
+          0.244,
+          0.3089,
+          0.2683,
+          0.2445,
+          0.2486,
+          0.2512,
+          0.238,
+          0.2526
+        ],
+        "olson": [
+          0.2583,
+          0.253,
+          0.2336,
+          0.2637,
+          0.2264,
+          0.2911,
+          0.2697,
+          0.2467,
+          0.2519,
+          0.2543,
+          0.2485,
+          0.2493
+        ],
+        "khaldun": [
+          0.3045,
+          0.2594,
+          0.2601,
+          0.2554,
+          0.2193,
+          0.304,
+          0.2766,
+          0.2506,
+          0.2444,
+          0.2573,
+          0.245,
+          0.257
+        ],
+        "acemoglu": [
+          0.24,
+          0.2462,
+          0.2374,
+          0.2592,
+          0.2178,
+          0.2795,
+          0.2645,
+          0.2482,
+          0.2419,
+          0.2584,
+          0.2573,
+          0.2552
+        ],
+        "beer": [
+          0.2542,
+          0.2537,
+          0.2539,
+          0.269,
+          0.2172,
+          0.2951,
+          0.2718,
+          0.246,
+          0.2356,
+          0.2494,
+          0.2342,
+          0.2653
+        ],
+        "random": [
+          0.3269,
+          0.3838,
+          0.3289,
+          0.392,
+          0.3103,
+          0.2961,
+          0.3553,
+          0.3433,
+          0.3224,
+          0.3543,
+          0.3008,
+          0.3676
+        ]
+      }
+    }
+  },
+  "runtime_seconds": 30.52
+}

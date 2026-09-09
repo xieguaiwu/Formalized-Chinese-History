@@ -1,0 +1,56 @@
+{
+  "T": 80,
+  "sigma_KL_true": 0.2,
+  "variants": {
+    "4a_allen_full": {
+      "time_s": 18.7,
+      "sigma_KL_mean": 0.11159263551235199,
+      "sigma_KL_5": 0.0595843568444252,
+      "sigma_KL_95": 0.18078391253948212,
+      "sigma_KL_excludes_1": true,
+      "s_K_mean": 0.2635285258293152,
+      "g_A_mean": 0.008074508979916573,
+      "waic": -1498.3290400505066
+    },
+    "4b_cobb_douglas": {
+      "time_s": 18.3,
+      "s_K_mean": 0.2284390777349472,
+      "g_A_mean": 0.008153393864631653,
+      "waic": -1066.452022433281
+    },
+    "4c_standard_savings": {
+      "time_s": 17.2,
+      "sigma_KL_mean": 0.11007854342460632,
+      "sigma_KL_5": 0.05463754013180733,
+      "sigma_KL_95": 0.1921657770872116,
+      "sigma_KL_excludes_1": true,
+      "s_K_mean": 0.21346598863601685,
+      "g_A_mean": 0.00809282436966896,
+      "waic": -1497.9011602401733
+    },
+    "4d_solow_baseline": {
+      "time_s": 14.8,
+      "s_K_mean": 0.20438173413276672,
+      "g_A_mean": 0.008195229806005955,
+      "waic": -1066.8282732963562
+    }
+  },
+  "waic_ranking": [
+    "4a_allen_full",
+    "4c_standard_savings",
+    "4d_solow_baseline",
+    "4b_cobb_douglas"
+  ],
+  "best": "4a_allen_full",
+  "d_waic_4a_vs_4c": -0.42787981033325195,
+  "d_waic_4a_vs_4b": -431.87701761722565,
+  "conclusion": {
+    "exit_criteria_1": "PASS",
+    "exit_criteria_1_value": -431.9,
+    "exit_criteria_2": "PASS",
+    "exit_criteria_2_value": 0.18078391253948212,
+    "kalecki_edge_delta_waic": -0.42787981033325195,
+    "note": "Translog edge (sigma_KL<1) is the dominant mechanism in synthetic Allen data; Kalecki savings edge contribution is small there. UK historical data needed for the class-savings test.",
+    "exit_criteria_1_note": "WAIC_4a - WAIC_4b <= -5 means Allen dominates Solow; actual -431.9"
+  }
+}

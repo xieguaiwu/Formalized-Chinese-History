@@ -1,0 +1,34 @@
+GPU: cuda:0 | T=80 N=3  chains=2
+
+--- T1: Logistic ---
+  26s  acc=1.000  WAIC=17  max R-hat=1.004
+--- T2: AR(1) ---
+  24s  phi=0.991  WAIC=-414
+--- T4: SSM flat ---
+  40s  g:0.0030->0.0020  WAIC=-182
+--- T5: SSM edges ---
+  155s  g:0.0030->0.0030  r:0.70->0.7000  WAIC=-1980
+--- T6: Hierarchical NC ---
+  2403s  mug:0.0030->0.0030  mur:0.70->0.7165  WAIC=-2405
+
+--- ABLATION ---
+  full        : 62s  g=0.00373  WAIC=-420
+  no_repair   : 63s  g=0.00195  WAIC=-180
+  no_decay    : 54s  g=1.69106  WAIC=-430
+  no_edges    : 62s  g=1.84022  WAIC=-191
+
+--- SBC: 20 sims (LogNormal(0,2), warmup=500, samples=500) ---
+/root/fch/experiment_v2_fixed.py:44: UserWarning: Site o: Out-of-support values provided to log prob method. The value argument should be within the support.
+  mcmc.run(jax.random.PRNGKey(SEED1), obs)
+  sim 10: Cannot find valid initial parameters. Please check your model again.
+/root/fch/experiment_v2_fixed.py:44: UserWarning: Site o: Out-of-support values provided to log prob method. The value argument should be within the support.
+  mcmc.run(jax.random.PRNGKey(SEED1), obs)
+  sim 11: Cannot find valid initial parameters. Please check your model again.
+  18/20 completed | recov=11/18
+  gamma KS: D=0.500 p=0.000 ✗
+  rho   KS: D=0.444 p=0.001 ✗
+
+============================================================
+COMPLETE: 2647s  |  best model by WAIC: T6_hier (-2405)
+Report: /root/fch/experiment_report_fixed.json
+============================================================
